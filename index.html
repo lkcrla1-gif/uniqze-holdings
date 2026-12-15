@@ -84,6 +84,13 @@ header{position:sticky;top:0;z-index:10;background:rgba(19,34,61,.97);backdrop-f
 .colors.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .btns.stack{flex-direction:column;align-items:center}
 .btns.stack .btn{width:min(100%,340px);text-align:center}
+.goods{padding-top:clamp(48px,7vw,90px);padding-bottom:clamp(48px,7vw,90px)}
+.goods .sec-head{margin-bottom:clamp(18px,3vw,36px)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,48px);max-width:820px;margin:0 auto}
+.prod{display:grid;gap:6px;justify-items:center;text-align:center;align-content:start}
+.prod h3{font-family:var(--serif-kr);font-weight:500;font-size:clamp(.98rem,2.6vw,1.3rem);letter-spacing:.02em}
+.prod p{font-size:clamp(.74rem,2vw,.9rem);color:var(--ink-soft);line-height:1.5}
+.prod .btn{margin-top:10px;padding:12px 0;width:min(100%,220px);text-align:center}
 .shop{margin-top:clamp(34px,6vw,64px);text-align:center;border-top:1px solid rgba(19,34,61,.2);padding-top:clamp(28px,5vw,48px)}
 .shop .caps{color:var(--oxblood)}
 .shop .btns{margin-top:20px}
@@ -336,79 +343,20 @@ header,.collections,footer,.band{background-image:var(--grain)}
       <div class="sec-head">
         <span class="caps">Les Accessoires</span>
         <h2>손에 닿는 <em>UNIQZE</em></h2>
-        <p>휴대폰 액세서리 사업의 제품은 두 가지입니다. 맥세이프 카드지갑과 맥세이프 휴대폰 케이스.</p>
       </div>
-
-      <div class="feature">
-        <img src="assets/trio.jpg" alt="토프, 그린, 네이비 세 가지 색의 UNIQZE 카드 월렛" width="1000" height="1000">
-        <div>
-          <h3>MagSafe Card Wallet<span>맥세이프 카드지갑 · 스탠드</span></h3>
-          <p>맥세이프로 휴대폰 뒷면에 붙이는 카드지갑입니다. 카드를 넣고, 펼치면 휴대폰을 세워 두는 스탠드가 됩니다. 겉과 속의 색을 다르게 써서 열 때마다 다른 표정을 보여 줍니다.</p>
-          <dl>
-            <div><dt>Pocket</dt><dd>앞면 카드 포켓, 아래쪽 반달 홈으로 밀어서 꺼냅니다</dd></div>
-            <div><dt>Stand</dt><dd>펼쳐서 가로로 세우는 거치대</dd></div>
-            <div><dt>Stitch</dt><dd>테두리를 따라 두른 같은 색 바느질</dd></div>
-            <div><dt>Mark</dt><dd>앞면 아래에 눌러 새긴 UNIQZE 로고</dd></div>
-          </dl>
-        </div>
-      </div>
-
-      <div class="colors">
-        <figure>
-          <img src="assets/taupe.jpg" alt="토프 색 카드 월렛" width="1000" height="1000" loading="lazy">
-          <figcaption><b>Taupe</b><span><i class="sw" style="background:#e8862f"></i>안쪽 오렌지</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/green.jpg" alt="그린 색 카드 월렛" width="1000" height="1000" loading="lazy">
-          <figcaption><b>Green</b><span><i class="sw" style="background:#f2b23a"></i>안쪽 옐로</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/navy.jpg" alt="네이비 색 카드 월렛" width="1000" height="1000" loading="lazy">
-          <figcaption><b>Navy</b><span><i class="sw" style="background:#8d8880"></i>안쪽 그레이</span></figcaption>
-        </figure>
-      </div>
-
-      <div class="details">
-        <figure>
-          <img src="assets/open.jpg" alt="펼친 카드 월렛 세 개. 안쪽은 옐로, 오렌지, 그레이" width="1000" height="1000" loading="lazy">
-          <figcaption><b>Inside</b>펼치면 보이는 두 번째 색</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/stand.jpg" alt="휴대폰 뒷면에 붙여 가로로 세운 토프 색 카드 월렛" width="1000" height="1000" loading="lazy">
-          <figcaption><b>Stand</b>휴대폰을 가로로 세운 모습</figcaption>
-        </figure>
-      </div>
-
-      <div class="feature case">
-        <img src="assets/case-natural.jpg" alt="맥세이프 링이 있는 투명 휴대폰 케이스를 씌운 아이폰 앞뒤 모습" width="900" height="900" loading="lazy">
-        <div>
-          <h3>MagSafe Case<span>맥세이프 휴대폰 케이스</span></h3>
-          <p>휴대폰의 색을 그대로 보여 주는 투명 케이스입니다. 뒷면의 맥세이프 링에 카드지갑이 그대로 붙습니다. 케이스와 카드지갑을 한 벌로 쓰도록 만들었습니다.</p>
-          <dl>
-            <div><dt>Clear</dt><dd>본체 색이 비치는 투명 케이스</dd></div>
-            <div><dt>MagSafe</dt><dd>뒷면 자석 링, 카드지갑과 함께 사용</dd></div>
-            <div><dt>Models</dt><dd>아이폰 · 갤럭시</dd></div>
-          </dl>
-        </div>
-      </div>
-
-      <div class="colors two">
-        <figure>
-          <img src="assets/case-blue.jpg" alt="파란 아이폰에 씌운 투명 맥세이프 케이스" width="900" height="900" loading="lazy">
-          <figcaption><b>iPhone</b><span>아이폰용</span></figcaption>
-        </figure>
-        <figure>
-          <img src="assets/case-galaxy.jpg" alt="손에 든 갤럭시에 씌운 투명 맥세이프 케이스" width="900" height="900" loading="lazy">
-          <figcaption><b>Galaxy</b><span>갤럭시용</span></figcaption>
-        </figure>
-      </div>
-
-      <div class="shop">
-        <span class="caps">Boutique · 네이버 스마트스토어</span>
-        <div class="btns stack">
-          <a class="btn dark" href="https://naver.me/GwfiXqEL" target="_blank" rel="noopener">맥세이프 카드지갑 구매하기</a>
-          <a class="btn dark" href="https://naver.me/F1aHkB1M" target="_blank" rel="noopener">맥세이프 케이스 구매하기</a>
-        </div>
+      <div class="pair">
+        <article class="prod">
+          <img src="assets/trio.jpg" alt="토프, 그린, 네이비 세 가지 색의 UNIQZE 맥세이프 카드지갑" width="1000" height="1000">
+          <h3>맥세이프 카드지갑</h3>
+          <p>붙이면 지갑, 펼치면 스탠드</p>
+          <a class="btn dark" href="https://naver.me/GwfiXqEL" target="_blank" rel="noopener">구매하기</a>
+        </article>
+        <article class="prod">
+          <img src="assets/case-natural.jpg" alt="맥세이프 링이 있는 투명 휴대폰 케이스" width="900" height="900">
+          <h3>맥세이프 케이스</h3>
+          <p>아이폰 · 갤럭시용 투명 케이스</p>
+          <a class="btn dark" href="https://naver.me/F1aHkB1M" target="_blank" rel="noopener">구매하기</a>
+        </article>
       </div>
     </div>
   </section>
