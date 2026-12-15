@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UNIQUEJE HOLDINGS 유니크제 홀딩스</title>
-<meta name="claude:search" content="유니크제 홀딩스(UNIQUEJE HOLDINGS) 회사 홈페이지. 채널 운영과 마케팅, 앱·게임 제작, 자동화 매크로, AI 화상영어 등 AI 기반 사업을 명품 가죽 공방 분위기로 소개한다. 짙은 에스프레소 가죽색, 옥스블러드, 황동색, 아이보리와 세리프 글꼴을 쓴 한 장짜리 소개 페이지.">
-<meta name="description" content="유니크제 홀딩스 — 채널, 앱, 자동화, AI 교육을 한 땀씩 짓는 AI 메종.">
+<title>UNIQZE HOLDINGS 유니크제 홀딩스</title>
+<meta name="claude:search" content="유니크제 홀딩스(UNIQZE HOLDINGS) 회사 홈페이지. 가죽 카드 월렛 제품과 함께 채널 운영과 마케팅, 앱·게임 제작, 자동화 매크로, AI 화상영어 등 AI 기반 사업을 명품 가죽 공방 분위기로 소개한다. 짙은 에스프레소 가죽색, 옥스블러드, 황동색, 아이보리와 세리프 글꼴을 쓴 한 장짜리 소개 페이지.">
+<meta name="description" content="유니크제 홀딩스 UNIQZE. 가죽 카드 월렛과 AI 기반 제작을 함께 하는 메종.">
 <meta name="theme-color" content="#17110e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@
   --serif-kr:"Noto Serif KR","Cormorant Garamond","Batang",serif;
   --body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --gutter:clamp(20px,5vw,72px);
-  --mono-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23b99a5f' stroke-opacity='.17' stroke-width='1'%3E%3Cpath d='M18 16v15a9 9 0 0 0 18 0V16'/%3E%3Cpath d='M42 16v22a8 8 0 0 1-12 7'/%3E%3Cpath d='M78 76v15a9 9 0 0 0 18 0V76'/%3E%3Cpath d='M102 76v22a8 8 0 0 1-12 7'/%3E%3Ccircle cx='90' cy='30' r='7'/%3E%3Ccircle cx='90' cy='30' r='2'/%3E%3Ccircle cx='30' cy='90' r='7'/%3E%3Ccircle cx='30' cy='90' r='2'/%3E%3C/g%3E%3C/svg%3E");
+  --mono-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23b99a5f' stroke-opacity='.17' stroke-width='1'%3E%3Cpath d='M18 16v15a9 9 0 0 0 18 0V16'/%3E%3Cpath d='M78 76v15a9 9 0 0 0 18 0V76'/%3E%3Ccircle cx='90' cy='30' r='7'/%3E%3Ccircle cx='90' cy='30' r='2'/%3E%3Ccircle cx='30' cy='90' r='7'/%3E%3Ccircle cx='30' cy='90' r='2'/%3E%3C/g%3E%3C/svg%3E");
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -49,6 +49,34 @@ header{position:sticky;top:0;z-index:10;background:rgba(23,17,14,.94);backdrop-f
 .nav ul{list-style:none;display:flex;gap:clamp(14px,3vw,36px);flex-wrap:wrap}
 .nav li a{font-family:var(--display);font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;color:var(--paper);padding:6px 0;border-bottom:1px solid transparent;transition:border-color .3s,color .3s}
 .nav li a:hover{color:var(--brass);border-color:var(--brass)}
+
+.brand{flex-direction:row;align-items:center;gap:12px}
+.brand i{width:26px;height:28px;background:var(--brass);-webkit-mask:url(assets/mark.png) center/contain no-repeat;mask:url(assets/mark.png) center/contain no-repeat;flex:none}
+.brand div{display:flex;flex-direction:column}
+.logo{width:min(64vw,400px);aspect-ratio:900/653;margin:clamp(24px,4vw,44px) auto 0;background:linear-gradient(180deg,#ead9ae 0%,#b99a5f 48%,#8a6c36 100%);-webkit-mask:url(assets/logo.png) center/contain no-repeat;mask:url(assets/logo.png) center/contain no-repeat}
+.seal.mark::before{content:"";width:30px;height:32px;background:var(--brass);-webkit-mask:url(assets/mark.png) center/contain no-repeat;mask:url(assets/mark.png) center/contain no-repeat}
+
+/* 제품 */
+.goods{background:#fff;color:var(--ink)}
+.goods .sec-head p{color:var(--ink-soft)}
+.goods img{display:block;width:100%;height:auto}
+.feature{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,4vw,60px);align-items:center;border-top:1px solid rgba(36,26,21,.2);border-bottom:1px solid rgba(36,26,21,.2);padding:clamp(10px,2vw,24px) 0}
+.feature h3{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,4.6vw,2.6rem);letter-spacing:.05em;line-height:1.15}
+.feature h3 span{display:block;font-family:var(--serif-kr);font-size:.95rem;letter-spacing:.08em;color:var(--oxblood);margin-top:10px}
+.feature p{margin-top:16px;color:var(--ink-soft);max-width:30em}
+.feature dl{margin:22px 0 clamp(20px,3vw,0px);border-top:1px solid rgba(36,26,21,.2)}
+.feature dl div{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid rgba(36,26,21,.12);align-items:baseline}
+.feature dt{font-family:var(--display);letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;color:var(--ink-soft);flex:0 0 76px}
+.feature dd{font-size:.93rem}
+.colors{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,28px);margin-top:clamp(26px,5vw,56px)}
+.colors figure,.details figure{display:grid;gap:8px;text-align:center}
+.colors figcaption b{display:block;font-family:var(--display);font-weight:400;letter-spacing:.22em;text-transform:uppercase;font-size:clamp(.72rem,2.2vw,.95rem)}
+.colors figcaption span{font-size:clamp(.7rem,2vw,.82rem);color:var(--ink-soft)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:baseline}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(26px,5vw,56px)}
+.details figure{border:1px dashed rgba(36,26,21,.35);padding:clamp(10px,2vw,20px)}
+.details figcaption{font-family:var(--serif-kr);font-size:.93rem;color:var(--ink-soft);padding-bottom:6px}
+.details figcaption b{display:block;font-family:var(--display);font-weight:400;letter-spacing:.26em;text-transform:uppercase;font-size:.78rem;color:var(--oxblood);margin-bottom:4px}
 
 /* 히어로 */
 .hero{position:relative;background:var(--leather) var(--mono-pattern);padding:clamp(18px,3vw,34px)}
@@ -143,7 +171,6 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
 
 @media (max-width:560px){
   .nav{justify-content:center;text-align:center}
-  .brand{align-items:center}
   .nav ul{justify-content:center;gap:14px;flex-wrap:nowrap}
   .nav li a{font-size:.66rem;letter-spacing:.14em}
   .line{grid-template-columns:1fr}
@@ -158,13 +185,13 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
 
 <header>
   <nav class="nav" aria-label="주요 메뉴">
-    <a class="brand" href="#top" aria-label="UNIQUEJE HOLDINGS 처음으로">
-      <b>UNIQUEJE</b><span>HOLDINGS</span>
+    <a class="brand" href="#top" aria-label="UNIQZE HOLDINGS 처음으로">
+      <i aria-hidden="true"></i><div><b>UNIQZE</b><span>HOLDINGS</span></div>
     </a>
     <ul>
       <li><a href="#maison">Maison</a></li>
+      <li><a href="#goods">Leather</a></li>
       <li><a href="#collections">Collections</a></li>
-      <li><a href="#craft">Craft</a></li>
       <li><a href="#atelier">Atelier</a></li>
     </ul>
   </nav>
@@ -174,14 +201,14 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
   <div class="hero">
     <div class="hero-frame">
       <p class="caps est">유니크제 홀딩스</p>
-      <p class="wordmark" aria-hidden="true">UNIQUEJE</p>
+      <div class="logo" role="img" aria-label="UNIQZE 로고"></div>
       <p class="wordmark-sub" aria-hidden="true">HOLDINGS</p>
       <div class="rule" aria-hidden="true"><i></i></div>
       <h1>기술을 한 땀씩,<br>명품처럼 짓습니다.</h1>
-      <p class="lead">채널, 앱, 자동화, 교육. 유니크제 홀딩스는 사람의 감각과 AI의 손을 함께 써서, 오래 쓰이는 것만 만듭니다.</p>
+      <p class="lead">가죽 카드 월렛에서 채널, 앱, 자동화, 교육까지. 유니크제 홀딩스는 사람의 감각과 AI의 손을 함께 써서, 오래 쓰이는 것만 만듭니다.</p>
       <div class="btns">
-        <a class="btn" href="#collections">컬렉션 보기</a>
-        <a class="btn ghost" href="#atelier">아틀리에 소개</a>
+        <a class="btn" href="#goods">제품 보기</a>
+        <a class="btn ghost" href="#collections">AI 사업 보기</a>
       </div>
     </div>
   </div>
@@ -193,13 +220,63 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
         <h2>하나뿐인 것을 <em>만드는 집</em></h2>
       </div>
       <div class="maison">
-        <p class="quote">가방 공방이 가죽을 고르고 한 땀씩 꿰매듯, 우리는 콘텐츠와 소프트웨어를 한 줄씩 다듬습니다. 빨리 만드는 일은 AI가 맡고, 무엇을 남길지는 사람이 정합니다.</p>
+        <p class="quote">가죽을 고르고 한 땀씩 꿰매 카드 월렛을 만들듯, 우리는 콘텐츠와 소프트웨어도 한 줄씩 다듬습니다. 빨리 만드는 일은 AI가 맡고, 무엇을 남길지는 사람이 정합니다.</p>
         <ul class="facts">
-          <li><span>House</span><b>유니크제 홀딩스 UNIQUEJE HOLDINGS</b></li>
+          <li><span>House</span><b>유니크제 홀딩스 UNIQZE HOLDINGS</b></li>
           <li><span>Métier</span><b>컴퓨터 프로그래밍 서비스업</b></li>
           <li><span>Atelier</span><b>경기도 파주시</b></li>
-          <li><span>Signature</span><b>AI 기반 제작과 운영</b></li>
+          <li><span>Signature</span><b>가죽 소품 · AI 기반 제작과 운영</b></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="goods" id="goods">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caps">La Maroquinerie</span>
+        <h2>손에 닿는 <em>UNIQZE</em></h2>
+        <p>유니크제의 대표 제품은 휴대폰 뒷면에 붙여 쓰는 가죽 카드 월렛입니다.</p>
+      </div>
+
+      <div class="feature">
+        <img src="assets/trio.jpg" alt="토프, 그린, 네이비 세 가지 색의 UNIQZE 카드 월렛" width="1000" height="1000">
+        <div>
+          <h3>Card Wallet<span>카드 월렛 · 스탠드</span></h3>
+          <p>카드를 넣고, 펼치면 휴대폰을 세워 두는 스탠드가 됩니다. 겉과 속의 색을 다르게 써서 열 때마다 다른 표정을 보여 줍니다.</p>
+          <dl>
+            <div><dt>Pocket</dt><dd>앞면 카드 포켓, 아래쪽 반달 홈으로 밀어서 꺼냅니다</dd></div>
+            <div><dt>Stand</dt><dd>펼쳐서 가로로 세우는 거치대</dd></div>
+            <div><dt>Stitch</dt><dd>테두리를 따라 두른 같은 색 바느질</dd></div>
+            <div><dt>Mark</dt><dd>앞면 아래에 눌러 새긴 UNIQZE 로고</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="colors">
+        <figure>
+          <img src="assets/taupe.jpg" alt="토프 색 카드 월렛" width="1000" height="1000" loading="lazy">
+          <figcaption><b>Taupe</b><span><i class="sw" style="background:#e8862f"></i>안쪽 오렌지</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/green.jpg" alt="그린 색 카드 월렛" width="1000" height="1000" loading="lazy">
+          <figcaption><b>Green</b><span><i class="sw" style="background:#f2b23a"></i>안쪽 옐로</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/navy.jpg" alt="네이비 색 카드 월렛" width="1000" height="1000" loading="lazy">
+          <figcaption><b>Navy</b><span><i class="sw" style="background:#8d8880"></i>안쪽 그레이</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="details">
+        <figure>
+          <img src="assets/open.jpg" alt="펼친 카드 월렛 세 개. 안쪽은 옐로, 오렌지, 그레이" width="1000" height="1000" loading="lazy">
+          <figcaption><b>Inside</b>펼치면 보이는 두 번째 색</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/stand.jpg" alt="휴대폰 뒷면에 붙여 가로로 세운 토프 색 카드 월렛" width="1000" height="1000" loading="lazy">
+          <figcaption><b>Stand</b>휴대폰을 가로로 세운 모습</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -209,7 +286,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
       <div class="sec-head">
         <span class="caps">Les Collections</span>
         <h2>다섯 개의 <em>라인</em></h2>
-        <p>유니크제 홀딩스가 직접 만들고 운영하는 일들입니다.</p>
+        <p>제품 밖에서 유니크제 홀딩스가 AI와 함께 직접 만들고 운영하는 일들입니다.</p>
       </div>
 
       <article class="line">
@@ -300,7 +377,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
           <p>Anthropic이 만든 AI. 유니크제 홀딩스의 모든 라인에서 설계하고, 코드를 쓰고, 영상을 편집하고, 채널을 돌봅니다. 도구가 아닌 동료로 일합니다.</p>
         </article>
         <article class="member">
-          <div class="seal" aria-hidden="true">U</div>
+          <div class="seal mark" aria-hidden="true"></div>
           <span class="caps">Founder</span>
           <h3>대표<small>방향 · 감각 · 최종 결정</small></h3>
           <p>무엇을 만들지, 무엇을 버릴지 정합니다. 직접 쓰고 싶은 것만 세상에 내놓는다는 원칙을 지킵니다.</p>
@@ -311,9 +388,9 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
 
   <section class="closing">
     <div class="wrap">
-      <span class="caps">Uniqueje</span>
+      <span class="caps">Uniqze</span>
       <h2>흔한 것은 많습니다.<br>우리는 하나뿐인 것을 만듭니다.</h2>
-      <p class="address" id="site-address">UNIQUEJE-HOLDINGS</p>
+      <p class="address" id="site-address">UNIQZE-HOLDINGS</p>
     </div>
   </section>
 </main>
@@ -321,7 +398,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
 <footer>
   <div class="foot">
     <div>
-      <h4>UNIQUEJE HOLDINGS</h4>
+      <h4>UNIQZE HOLDINGS</h4>
       <p>유니크제 홀딩스</p>
     </div>
     <div>
@@ -331,6 +408,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
     <div>
       <span class="caps">Collections</span>
       <ul>
+        <li>가죽 카드 월렛</li>
         <li>채널 운영 · 마케팅</li>
         <li>앱 제작</li>
         <li>자동화 · 매크로</li>
@@ -338,14 +416,14 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
       </ul>
     </div>
   </div>
-  <p class="copy">© 2026 Uniqueje Holdings · Crafted with AI in Paju</p>
+  <p class="copy">© 2026 Uniqze Holdings · Crafted with AI in Paju</p>
 </footer>
 
 <script>
 // 접속한 주소를 그대로 보여 준다(파일로 열었을 때는 기본 표기 유지)
 (function(){
   var el=document.getElementById('site-address');
-  if(location.protocol.indexOf('http')===0 && /uniqueje/i.test(location.href)){
+  if(location.protocol.indexOf('http')===0 && /uniqze/i.test(location.href)){
     el.textContent=(location.host+location.pathname).replace(/\/$/,'').replace(/\/index\.html$/,'');
   }
 })();
