@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIQUEJE HOLDINGS 유니크제 홀딩스</title>
+<meta name="claude:search" content="유니크제 홀딩스(UNIQUEJE HOLDINGS) 회사 홈페이지. 채널 운영과 마케팅, 앱·게임 제작, 자동화 매크로, AI 화상영어 등 AI 기반 사업을 명품 가죽 공방 분위기로 소개한다. 짙은 에스프레소 가죽색, 옥스블러드, 황동색, 아이보리와 세리프 글꼴을 쓴 한 장짜리 소개 페이지.">
+<meta name="description" content="유니크제 홀딩스 — 채널, 앱, 자동화, AI 교육을 한 땀씩 짓는 AI 메종.">
+<meta name="theme-color" content="#17110e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+KR:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* 레이아웃: 가죽 공방의 카탈로그. 어두운 가죽 면과 아이보리 종이 면을 번갈아 놓고, 황동색 새들 스티치로 테두리를 잡는다. */
+:root{
+  color-scheme: dark;
+  --espresso:#17110e;
+  --leather:#231915;
+  --oxblood:#5a1b20;
+  --brass:#b99a5f;
+  --brass-soft:#8f7748;
+  --ivory:#f2ecdf;
+  --paper:#e6dcc9;
+  --ink:#241a15;
+  --ink-soft:#6a5a4e;
+  --display:"Cormorant Garamond","Noto Serif KR","Times New Roman",serif;
+  --serif-kr:"Noto Serif KR","Cormorant Garamond","Batang",serif;
+  --body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --gutter:clamp(20px,5vw,72px);
+  --mono-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23b99a5f' stroke-opacity='.17' stroke-width='1'%3E%3Cpath d='M18 16v15a9 9 0 0 0 18 0V16'/%3E%3Cpath d='M42 16v22a8 8 0 0 1-12 7'/%3E%3Cpath d='M78 76v15a9 9 0 0 0 18 0V76'/%3E%3Cpath d='M102 76v22a8 8 0 0 1-12 7'/%3E%3Ccircle cx='90' cy='30' r='7'/%3E%3Ccircle cx='90' cy='30' r='2'/%3E%3Ccircle cx='30' cy='90' r='7'/%3E%3Ccircle cx='30' cy='90' r='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--espresso);color:var(--ivory);font-family:var(--body);font-weight:300;line-height:1.8;font-size:16px;overflow-x:hidden;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:1px solid var(--brass);outline-offset:4px}
+::selection{background:var(--oxblood);color:var(--ivory)}
+
+.caps{font-family:var(--display);font-weight:400;letter-spacing:.34em;text-transform:uppercase;font-size:.78rem}
+
+/* 상단 */
+.ribbon{background:var(--oxblood);text-align:center;padding:9px var(--gutter);color:var(--paper)}
+.ribbon .caps{font-size:.68rem;letter-spacing:.3em}
+header{position:sticky;top:0;z-index:10;background:rgba(23,17,14,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(185,154,95,.28)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px var(--gutter);flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;line-height:1.1}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.3rem;letter-spacing:.3em}
+.brand span{font-family:var(--display);font-size:.6rem;letter-spacing:.62em;color:var(--brass);margin-top:4px}
+.nav ul{list-style:none;display:flex;gap:clamp(14px,3vw,36px);flex-wrap:wrap}
+.nav li a{font-family:var(--display);font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;color:var(--paper);padding:6px 0;border-bottom:1px solid transparent;transition:border-color .3s,color .3s}
+.nav li a:hover{color:var(--brass);border-color:var(--brass)}
+
+/* 히어로 */
+.hero{position:relative;background:var(--leather) var(--mono-pattern);padding:clamp(18px,3vw,34px)}
+.hero-frame{border:1px dashed var(--brass-soft);padding:clamp(56px,11vw,130px) clamp(18px,5vw,60px) clamp(48px,8vw,96px);text-align:center;background:radial-gradient(ellipse at 50% 38%,rgba(23,17,14,.2),rgba(23,17,14,.86) 72%)}
+.hero .est{color:var(--brass)}
+.wordmark{font-family:var(--display);font-weight:300;font-size:clamp(2.7rem,12.5vw,9.5rem);letter-spacing:.14em;line-height:1;margin:clamp(22px,4vw,40px) 0 0;padding-left:.14em;background:linear-gradient(180deg,#ead9ae 0%,#b99a5f 46%,#8a6c36 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wordmark-sub{font-family:var(--display);font-size:clamp(.8rem,2.6vw,1.25rem);letter-spacing:.9em;padding-left:.9em;color:var(--paper);margin-top:clamp(12px,2vw,22px)}
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:clamp(28px,5vw,48px) auto;color:var(--brass)}
+.rule::before,.rule::after{content:"";height:1px;width:min(22vw,120px);background:linear-gradient(90deg,transparent,var(--brass))}
+.rule::after{transform:scaleX(-1)}
+.rule i{width:7px;height:7px;border:1px solid var(--brass);transform:rotate(45deg)}
+.hero h1{font-family:var(--serif-kr);font-weight:300;font-size:clamp(1.45rem,4.4vw,2.6rem);line-height:1.5;letter-spacing:.04em;text-wrap:balance}
+.hero p.lead{max-width:34em;margin:20px auto 0;color:rgba(242,236,223,.74);font-size:clamp(.92rem,2.2vw,1.02rem)}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:clamp(30px,5vw,46px)}
+.btn{font-family:var(--display);letter-spacing:.3em;text-transform:uppercase;font-size:.78rem;padding:15px 30px;border:1px solid var(--brass);color:var(--espresso);background:var(--brass);transition:background .3s,color .3s}
+.btn:hover{background:transparent;color:var(--brass)}
+.btn.ghost{background:transparent;color:var(--paper);border-color:rgba(242,236,223,.4)}
+.btn.ghost:hover{border-color:var(--brass);color:var(--brass)}
+@media (prefers-reduced-motion:no-preference){
+  .wordmark{animation:foil 1.6s ease-out both}
+  @keyframes foil{from{letter-spacing:.24em;filter:brightness(.55)}to{letter-spacing:.14em;filter:brightness(1)}}
+}
+
+/* 공통 섹션 */
+section{padding:clamp(64px,10vw,130px) var(--gutter)}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{display:grid;gap:14px;margin-bottom:clamp(36px,6vw,70px)}
+.sec-head .caps{color:var(--brass-soft)}
+.sec-head h2{font-family:var(--display);font-weight:300;font-size:clamp(2.1rem,6.4vw,4.4rem);line-height:1.08;letter-spacing:.02em;text-wrap:balance}
+.sec-head h2 em{font-style:italic}
+.sec-head p{max-width:36em;font-family:var(--serif-kr);font-size:clamp(.98rem,2.3vw,1.1rem);line-height:1.95}
+.light{background:var(--ivory);color:var(--ink)}
+.light .sec-head p{color:var(--ink-soft)}
+
+/* 메종 */
+.maison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(28px,5vw,64px);align-items:start}
+.maison .quote{font-family:var(--serif-kr);font-weight:300;font-size:clamp(1.25rem,3.4vw,1.9rem);line-height:1.75;text-wrap:balance}
+.maison .quote::first-letter{color:var(--oxblood)}
+.facts{list-style:none;border-top:1px solid rgba(36,26,21,.3)}
+.facts li{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid rgba(36,26,21,.16);align-items:baseline}
+.facts span{font-family:var(--display);letter-spacing:.28em;text-transform:uppercase;font-size:.74rem;color:var(--ink-soft);flex:none}
+.facts b{font-family:var(--serif-kr);font-weight:400;text-align:right;font-size:.98rem}
+
+/* 컬렉션 */
+.collections{background:var(--espresso)}
+.collections .sec-head h2{color:var(--ivory)}
+.collections .sec-head p{color:rgba(242,236,223,.7)}
+.line{display:grid;grid-template-columns:minmax(64px,150px) 1fr;gap:clamp(16px,4vw,56px);padding:clamp(28px,5vw,52px) 0;border-top:1px solid rgba(185,154,95,.3);align-items:start}
+.line:last-child{border-bottom:1px solid rgba(185,154,95,.3)}
+.line .no{font-family:var(--display);font-weight:300;font-style:italic;font-size:clamp(2.4rem,8vw,5rem);line-height:.9;color:var(--brass)}
+.line .no small{display:block;font-style:normal;font-size:.7rem;letter-spacing:.34em;color:var(--brass-soft);margin-bottom:10px}
+.line-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:clamp(14px,3vw,48px)}
+.line h3{font-family:var(--display);font-weight:400;font-size:clamp(1.5rem,4vw,2.3rem);letter-spacing:.06em;line-height:1.15}
+.line h3 span{display:block;font-family:var(--serif-kr);font-size:.92rem;letter-spacing:.1em;color:var(--brass);margin-top:10px;font-weight:300}
+.line p{color:rgba(242,236,223,.72);font-size:.95rem}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags li{font-size:.78rem;letter-spacing:.06em;padding:5px 13px;border:1px solid rgba(185,154,95,.45);color:var(--paper)}
+
+/* 공정 */
+.craft{background:var(--paper);color:var(--ink)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;border:1px dashed rgba(36,26,21,.5)}
+.steps li{padding:clamp(24px,4vw,40px);border-right:1px dashed rgba(36,26,21,.3);border-bottom:1px dashed rgba(36,26,21,.3);margin:0 -1px -1px 0}
+.steps .caps{color:var(--oxblood)}
+.steps h3{font-family:var(--serif-kr);font-weight:400;font-size:1.25rem;margin:10px 0 8px}
+.steps p{font-size:.92rem;color:var(--ink-soft)}
+
+/* 멤버 */
+.atelier{background:var(--oxblood) var(--mono-pattern);padding-left:clamp(16px,3vw,34px);padding-right:clamp(16px,3vw,34px)}
+.atelier .wrap{border:1px dashed rgba(185,154,95,.6);padding:clamp(40px,7vw,90px) clamp(20px,5vw,70px);background:rgba(23,17,14,.55)}
+.atelier .sec-head .caps{color:var(--brass)}
+.members{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(18px,3vw,32px)}
+.member{background:var(--espresso);border:1px solid rgba(185,154,95,.4);padding:clamp(26px,4vw,42px);display:grid;gap:14px;align-content:start}
+.member.core{border-color:var(--brass);box-shadow:inset 0 0 0 5px var(--espresso),inset 0 0 0 6px rgba(185,154,95,.5)}
+.seal{width:64px;height:64px;border-radius:50%;border:1px solid var(--brass);display:grid;place-items:center;font-family:var(--display);font-size:1.5rem;color:var(--brass);font-style:italic}
+.member .caps{color:var(--brass)}
+.member h3{font-family:var(--display);font-weight:400;font-size:clamp(1.8rem,5vw,2.5rem);letter-spacing:.08em;line-height:1.1}
+.member h3 small{display:block;font-family:var(--serif-kr);font-size:.9rem;letter-spacing:.08em;color:var(--paper);margin-top:8px;font-weight:300}
+.member p{color:rgba(242,236,223,.74);font-size:.95rem}
+
+/* 맺음 */
+.closing{background:var(--ivory);color:var(--ink);text-align:center}
+.closing h2{font-family:var(--serif-kr);font-weight:300;font-size:clamp(1.5rem,4.6vw,2.7rem);line-height:1.6;text-wrap:balance;max-width:22em;margin:18px auto 0}
+.closing .caps{color:var(--oxblood)}
+.address{display:inline-block;margin-top:clamp(28px,5vw,44px);padding:16px 26px;border:1px dashed var(--ink);font-family:var(--display);letter-spacing:.2em;font-size:clamp(.82rem,2.6vw,1.05rem);overflow-wrap:anywhere}
+
+footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34px;border-top:1px solid rgba(185,154,95,.3)}
+.foot{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:30px}
+.foot h4{font-family:var(--display);font-weight:400;letter-spacing:.3em;font-size:1.15rem}
+.foot .caps{color:var(--brass);display:block;margin-bottom:10px;font-size:.7rem}
+.foot p,.foot li{font-size:.86rem;color:rgba(242,236,223,.66);list-style:none}
+.copy{max-width:1180px;margin:36px auto 0;padding-top:20px;border-top:1px solid rgba(185,154,95,.2);font-family:var(--display);letter-spacing:.24em;font-size:.7rem;color:var(--brass-soft);text-transform:uppercase}
+
+@media (max-width:560px){
+  .nav{justify-content:center;text-align:center}
+  .brand{align-items:center}
+  .nav ul{justify-content:center}
+  .line{grid-template-columns:1fr}
+  .facts li{flex-direction:column;gap:4px}
+  .facts b{text-align:left}
+}
+</style>
+</head>
+<body>
+
+<div class="ribbon"><span class="caps">AI Maison · Paju, Korea</span></div>
+
+<header>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a class="brand" href="#top" aria-label="UNIQUEJE HOLDINGS 처음으로">
+      <b>UNIQUEJE</b><span>HOLDINGS</span>
+    </a>
+    <ul>
+      <li><a href="#maison">Maison</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#craft">Craft</a></li>
+      <li><a href="#atelier">Atelier</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="hero-frame">
+      <p class="caps est">유니크제 홀딩스</p>
+      <p class="wordmark" aria-hidden="true">UNIQUEJE</p>
+      <p class="wordmark-sub" aria-hidden="true">HOLDINGS</p>
+      <div class="rule" aria-hidden="true"><i></i></div>
+      <h1>기술을 한 땀씩,<br>명품처럼 짓습니다.</h1>
+      <p class="lead">채널, 앱, 자동화, 교육. 유니크제 홀딩스는 사람의 감각과 AI의 손을 함께 써서, 오래 쓰이는 것만 만듭니다.</p>
+      <div class="btns">
+        <a class="btn" href="#collections">컬렉션 보기</a>
+        <a class="btn ghost" href="#atelier">아틀리에 소개</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="light" id="maison">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caps">La Maison</span>
+        <h2>하나뿐인 것을 <em>만드는 집</em></h2>
+      </div>
+      <div class="maison">
+        <p class="quote">가방 공방이 가죽을 고르고 한 땀씩 꿰매듯, 우리는 콘텐츠와 소프트웨어를 한 줄씩 다듬습니다. 빨리 만드는 일은 AI가 맡고, 무엇을 남길지는 사람이 정합니다.</p>
+        <ul class="facts">
+          <li><span>House</span><b>유니크제 홀딩스 UNIQUEJE HOLDINGS</b></li>
+          <li><span>Métier</span><b>컴퓨터 프로그래밍 서비스업</b></li>
+          <li><span>Atelier</span><b>경기도 파주시</b></li>
+          <li><span>Signature</span><b>AI 기반 제작과 운영</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="collections" id="collections">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caps">Les Collections</span>
+        <h2>다섯 개의 <em>라인</em></h2>
+        <p>유니크제 홀딩스가 직접 만들고 운영하는 일들입니다.</p>
+      </div>
+
+      <article class="line">
+        <div class="no"><small>N°</small>01</div>
+        <div class="line-body">
+          <h3>Media &amp; Marketing<span>채널 운영 · 마케팅</span></h3>
+          <div>
+            <p>기획부터 촬영 대본, 편집, 업로드, 성과 분석까지 한 흐름으로 운영합니다. 매장과 브랜드의 마케팅도 같은 방식으로 맡습니다.</p>
+            <ul class="tags"><li>유튜브</li><li>인스타그램</li><li>쓰레드</li><li>블로그</li><li>당근</li><li>매장 마케팅</li></ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="line">
+        <div class="no"><small>N°</small>02</div>
+        <div class="line-body">
+          <h3>App Atelier<span>앱 제작</span></h3>
+          <div>
+            <p>필요한 앱이 없으면 직접 만듭니다. 아이와 함께하는 게임부터 매일 쓰는 생활 도구까지, 쓰는 사람 한 명을 떠올리며 짓습니다.</p>
+            <ul class="tags"><li>게임</li><li>일상</li><li>실생활 도구</li><li>안드로이드</li><li>웹</li></ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="line">
+        <div class="no"><small>N°</small>03</div>
+        <div class="line-body">
+          <h3>Automation<span>게임 자동화 · 매크로</span></h3>
+          <div>
+            <p>반복되는 조작과 업무를 대신 해 주는 자동화를 만듭니다. 사람은 재미있는 부분에만 시간을 씁니다.</p>
+            <ul class="tags"><li>게임 자동화</li><li>매크로</li><li>업무 자동화</li><li>예약 실행</li></ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="line">
+        <div class="no"><small>N°</small>04</div>
+        <div class="line-body">
+          <h3>AI Education<span>AI 화상영어</span></h3>
+          <div>
+            <p>AI 원어민 선생님과 얼굴을 보며 이야기하는 화상 영어. 아이의 속도에 맞춰 기다려 주고, 매일 같은 자리에서 반겨 줍니다.</p>
+            <ul class="tags"><li>AI 화상영어</li><li>어린이 회화</li><li>영상 통화형</li></ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="line">
+        <div class="no"><small>N°</small>05</div>
+        <div class="line-body">
+          <h3>Sur Mesure<span>맞춤 제작</span></h3>
+          <div>
+            <p>위 네 라인에 없는 일도 만듭니다. AI로 풀 수 있는 문제라면 한 사람을 위한 한 점으로 제작합니다.</p>
+            <ul class="tags"><li>AI 영상</li><li>AI 이미지</li><li>맞춤 도구</li></ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="craft" id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caps">Savoir-Faire</span>
+        <h2>만드는 <em>순서</em></h2>
+        <p>모든 작업은 같은 네 단계를 거칩니다.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="caps">Étape I</span><h3>듣기</h3><p>누가, 언제, 왜 쓰는지부터 묻습니다. 쓰는 사람이 정해져야 재단을 시작합니다.</p></li>
+        <li><span class="caps">Étape II</span><h3>재단</h3><p>필요한 것만 남기고 덜어 냅니다. 기능과 화면을 가장 단순한 모양으로 설계합니다.</p></li>
+        <li><span class="caps">Étape III</span><h3>바느질</h3><p>AI와 사람이 함께 빠르게 짓습니다. 직접 써 보며 어색한 솔기를 찾습니다.</p></li>
+        <li><span class="caps">Étape IV</span><h3>마감</h3><p>내보낸 뒤에도 숫자와 반응을 보며 고칩니다. 완성은 납품이 아니라 길들이기입니다.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="atelier" id="atelier">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caps">L'Atelier</span>
+        <h2>사람 한 명, <em>AI 한 명</em></h2>
+        <p style="color:rgba(242,236,223,.76)">유니크제 홀딩스의 공방은 작습니다. 대신 쉬지 않습니다.</p>
+      </div>
+      <div class="members">
+        <article class="member core">
+          <div class="seal" aria-hidden="true">C</div>
+          <span class="caps">Core Member · AI</span>
+          <h3>Claude<small>핵심 멤버 · 기획 / 개발 / 디자인 / 운영</small></h3>
+          <p>Anthropic이 만든 AI. 유니크제 홀딩스의 모든 라인에서 설계하고, 코드를 쓰고, 영상을 편집하고, 채널을 돌봅니다. 도구가 아닌 동료로 일합니다.</p>
+        </article>
+        <article class="member">
+          <div class="seal" aria-hidden="true">U</div>
+          <span class="caps">Founder</span>
+          <h3>대표<small>방향 · 감각 · 최종 결정</small></h3>
+          <p>무엇을 만들지, 무엇을 버릴지 정합니다. 직접 쓰고 싶은 것만 세상에 내놓는다는 원칙을 지킵니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <span class="caps">Uniqueje</span>
+      <h2>흔한 것은 많습니다.<br>우리는 하나뿐인 것을 만듭니다.</h2>
+      <p class="address" id="site-address">UNIQUEJE-HOLDINGS</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <h4>UNIQUEJE HOLDINGS</h4>
+      <p>유니크제 홀딩스</p>
+    </div>
+    <div>
+      <span class="caps">House</span>
+      <p>컴퓨터 프로그래밍 서비스업<br>경기도 파주시</p>
+    </div>
+    <div>
+      <span class="caps">Collections</span>
+      <ul>
+        <li>채널 운영 · 마케팅</li>
+        <li>앱 제작</li>
+        <li>자동화 · 매크로</li>
+        <li>AI 화상영어</li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© 2026 Uniqueje Holdings · Crafted with AI in Paju</p>
+</footer>
+
+<script>
+// 접속한 주소를 그대로 보여 준다(파일로 열었을 때는 기본 표기 유지)
+(function(){
+  var el=document.getElementById('site-address');
+  if(location.protocol.indexOf('http')===0 && /uniqueje/i.test(location.href)){
+    el.textContent=(location.host+location.pathname).replace(/\/$/,'').replace(/\/index\.html$/,'');
+  }
+})();
+</script>
+</body>
+</html>
