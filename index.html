@@ -6,6 +6,15 @@
 <title>UNIQZE HOLDINGS 유니크제 홀딩스</title>
 <meta name="claude:search" content="유니크제 홀딩스(UNIQZE HOLDINGS) 회사 홈페이지. 마케팅 회사로서 마케팅, 휴대폰 액세서리(맥세이프 카드지갑과 맥세이프 휴대폰 케이스), APP 제작, AI Everything, AI Finance(주식분석·투자정보·트레이딩) 다섯 가지 사업과 CEO와 CFO를 소개한다. 카드 월렛의 그린, 네이비, 토프 그레이에 세리프 글꼴을 쓴 명품 공방 분위기 한 장짜리 페이지.">
 <meta name="description" content="유니크제 홀딩스 UNIQZE. 마케팅, 휴대폰 액세서리, APP 제작, AI Everything, AI Finance.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://uniqze.co.kr/">
+<meta property="og:title" content="UNIQZE HOLDINGS 유니크제 홀딩스">
+<meta property="og:description" content="마케팅 · 휴대폰 액세서리 · APP 제작 · AI Everything · AI Finance">
+<meta property="og:image" content="https://uniqze.co.kr/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/mark.png">
 <meta name="theme-color" content="#1b6a40">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -281,19 +290,17 @@ header,.collections,footer,.band{background-image:var(--grain)}
 /* 다섯 가지 사업: 한눈에 */
 .collections{padding-top:clamp(48px,7vw,90px);padding-bottom:clamp(48px,7vw,90px)}
 .collections .sec-head{margin-bottom:clamp(20px,3vw,40px)}
-.biz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
-.b{position:relative;border:1px solid rgba(188,171,152,.4);padding:clamp(18px,2.6vw,30px) clamp(14px,2vw,26px);display:grid;gap:6px;align-content:start;background:rgba(255,255,255,.03)}
-.b .n{font-family:var(--display);font-style:italic;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1;color:var(--brass)}
-.b small{font-family:var(--display);letter-spacing:.22em;text-transform:uppercase;font-size:.66rem;color:var(--brass);margin-top:8px}
-.b h3{font-family:var(--serif-kr);font-weight:500;font-size:clamp(1.25rem,3.6vw,1.7rem);line-height:1.25;color:#fff;letter-spacing:.01em}
-.b p{font-size:clamp(.8rem,2.1vw,.92rem);line-height:1.6;color:rgba(245,242,236,.78)}
-.b.main{grid-column:1/-1;background:var(--oxblood) var(--grain);border-color:rgba(255,255,255,.5);box-shadow:inset 0 0 0 5px var(--oxblood),inset 0 0 0 6px rgba(255,255,255,.35);display:flex;gap:clamp(16px,4vw,48px);align-items:flex-start;padding:clamp(26px,4vw,46px)}
-.b.main .n{font-size:clamp(2.6rem,8vw,5rem);color:#fff}
-.b.main small{color:#e6ddd2;margin-top:0;display:block}
-.b.main h3{font-size:clamp(2rem,6.5vw,3.4rem);margin:6px 0 8px}
-.b.main p{color:rgba(255,255,255,.9);max-width:34em}
-.b.main .tags li,.b.main .tags li:first-child{border-color:rgba(255,255,255,.55);color:#fff}
-@media (max-width:760px){.biz{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.biz{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,18px)}
+.b{border:1px solid rgba(188,171,152,.4);background:rgba(255,255,255,.03);display:flex;flex-direction:column;min-width:0}
+.b figure{position:relative;margin:0;aspect-ratio:1/1;overflow:hidden;background:#0d182c}
+.b figure img{width:100%;height:100%;object-fit:cover;display:block}
+.b figcaption{position:absolute;left:0;bottom:0;font-size:.68rem;letter-spacing:.04em;padding:4px 9px;background:rgba(19,34,61,.82);color:#e6ddd2}
+.b .bt{padding:clamp(14px,1.6vw,20px);display:grid;gap:4px;align-content:start}
+.b .n{font-family:var(--display);font-style:italic;font-size:1.5rem;line-height:1;color:var(--brass)}
+.b small{font-family:var(--display);letter-spacing:.2em;text-transform:uppercase;font-size:.62rem;color:var(--brass)}
+.b h3{font-family:var(--serif-kr);font-weight:500;font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.3;color:#fff}
+.b p{font-size:.86rem;line-height:1.6;color:rgba(245,242,236,.8)}
+@media (max-width:900px){.biz{grid-template-columns:1fr}.b{flex-direction:row;align-items:stretch}.b figure{flex:0 0 40%;aspect-ratio:auto;min-height:132px}.b .bt{flex:1;align-content:center}.b h3{font-size:1.3rem}}
 .seal:not(.mark){font-size:2.9rem;line-height:1;padding-bottom:4px}
 /* 읽기 편하게: 눈부심을 낮춘 바탕, 조금 더 굵은 글자 */
 body{font-weight:400}
@@ -347,38 +354,25 @@ body{font-weight:400}
         <h2>다섯 가지 <em>사업</em></h2>
       </div>
       <div class="biz">
-        <article class="b main">
-          <span class="n">01</span>
-          <div>
-            <small>Marketing · 본업</small>
-            <h3>마케팅</h3>
-            <p>채널 기획부터 콘텐츠 제작, 업로드, 성과 분석, 홈페이지 구축까지 맡는 마케팅 회사입니다.</p>
-            <ul class="tags"><li>유튜브</li><li>인스타그램</li><li>틱톡</li><li>샤오홍슈</li><li>쓰레드</li><li>블로그</li><li>당근</li><li>매장 마케팅</li><li>홈페이지 구축</li></ul>
-          </div>
+        <article class="b">
+          <figure><img src="assets/work-marketing.jpg" alt="직접 만든 매장 홍보 영상의 한 장면" loading="lazy" width="800" height="800"><figcaption>매장 홍보 영상</figcaption></figure>
+          <div class="bt"><span class="n">01</span><small>Marketing · 본업</small><h3>마케팅</h3><p>유튜브·인스타·틱톡·샤오홍슈·쓰레드·블로그·당근, 매장 홍보 영상과 홈페이지까지 만듭니다.</p></div>
         </article>
         <article class="b">
-          <span class="n">02</span>
-          <small>Mobile Accessories</small>
-          <h3>휴대폰 액세서리</h3>
-          <p>맥세이프 카드지갑 · 맥세이프 케이스</p>
+          <figure><img src="assets/trio.jpg" alt="판매 중인 맥세이프 카드지갑 세 가지 색" loading="lazy" width="800" height="800"><figcaption>판매 중인 카드지갑</figcaption></figure>
+          <div class="bt"><span class="n">02</span><small>Mobile Accessories</small><h3>휴대폰 액세서리</h3><p>맥세이프 카드지갑과 맥세이프 케이스를 판매합니다.</p></div>
         </article>
         <article class="b">
-          <span class="n">03</span>
-          <small>App Studio</small>
-          <h3>APP 제작</h3>
-          <p>게임 · 일상 · 실생활 앱</p>
+          <figure><img src="assets/work-app.jpg" alt="직접 만든 모바일 액션 게임 화면" loading="lazy" width="800" height="800"><figcaption>직접 만든 게임</figcaption></figure>
+          <div class="bt"><span class="n">03</span><small>App Studio</small><h3>APP 제작</h3><p>게임, 일상, 실생활 앱을 만듭니다.</p></div>
         </article>
         <article class="b">
-          <span class="n">04</span>
-          <small>AI Everything</small>
-          <h3>AI 에브리띵</h3>
-          <p>자동화 매크로 · AI 화상영어 · AI 영상</p>
+          <figure><img src="assets/work-ai.jpg" alt="직접 만든 AI 화상영어 앱 화면" loading="lazy" width="800" height="800"><figcaption>AI 화상영어 앱</figcaption></figure>
+          <div class="bt"><span class="n">04</span><small>AI Everything</small><h3>AI 에브리띵</h3><p>자동화 매크로, AI 화상영어, AI 영상을 만듭니다.</p></div>
         </article>
         <article class="b">
-          <span class="n">05</span>
-          <small>AI Finance</small>
-          <h3>AI 금융</h3>
-          <p>AI 주식분석 · 투자정보 · 트레이딩</p>
+          <figure><img src="assets/work-finance.jpg" alt="AI가 작성한 주식 분석 리포트 화면" loading="lazy" width="800" height="800"><figcaption>AI 분석 리포트</figcaption></figure>
+          <div class="bt"><span class="n">05</span><small>AI Finance</small><h3>AI 금융</h3><p>AI가 주식 분석과 투자 정보를 정리합니다.</p></div>
         </article>
       </div>
     </div>
