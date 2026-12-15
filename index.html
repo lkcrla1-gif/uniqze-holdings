@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UNIQZE HOLDINGS 유니크제 홀딩스</title>
-<meta name="claude:search" content="유니크제 홀딩스(UNIQZE HOLDINGS) 회사 홈페이지. 가죽 카드 월렛 제품과 함께 채널 운영과 마케팅, 앱·게임 제작, 자동화 매크로, AI 화상영어 등 AI 기반 사업을 명품 가죽 공방 분위기로 소개한다. 짙은 에스프레소 가죽색, 옥스블러드, 황동색, 아이보리와 세리프 글꼴을 쓴 한 장짜리 소개 페이지.">
-<meta name="description" content="유니크제 홀딩스 UNIQZE. 가죽 카드 월렛과 AI 기반 제작을 함께 하는 메종.">
+<meta name="claude:search" content="유니크제 홀딩스(UNIQZE HOLDINGS) 회사 홈페이지. 마케팅 회사로서 마케팅, 휴대폰 액세서리(가죽 카드 월렛), APP 제작, AI Everything 네 가지 사업과 CEO, CFO, 그리고 하우스 인텔리전스 Claude를 소개한다. 짙은 가죽색과 황동색, 세리프 글꼴의 명품 공방 분위기 한 장짜리 페이지.">
+<meta name="description" content="유니크제 홀딩스 UNIQZE. 마케팅, 휴대폰 액세서리, APP 제작, AI Everything.">
 <meta name="theme-color" content="#17110e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,6 +78,24 @@ header{position:sticky;top:0;z-index:10;background:rgba(23,17,14,.94);backdrop-f
 .details figure{border:1px dashed rgba(36,26,21,.35);padding:clamp(10px,2vw,20px)}
 .details figcaption{font-family:var(--serif-kr);font-size:.93rem;color:var(--ink-soft);padding-bottom:6px}
 .details figcaption b{display:block;font-family:var(--display);font-weight:400;letter-spacing:.26em;text-transform:uppercase;font-size:.78rem;color:var(--oxblood);margin-bottom:4px}
+
+.shop{margin-top:clamp(34px,6vw,64px);text-align:center;border-top:1px solid rgba(36,26,21,.2);padding-top:clamp(28px,5vw,48px)}
+.shop .caps{color:var(--oxblood)}
+.shop .btns{margin-top:20px}
+.shop p{margin-top:16px;font-family:var(--display);letter-spacing:.12em;font-size:.82rem;color:var(--ink-soft);overflow-wrap:anywhere}
+.btn.dark{background:var(--espresso);border-color:var(--espresso);color:var(--ivory)}
+.btn.dark:hover{background:transparent;color:var(--espresso)}
+.line a.more{display:inline-block;margin-top:16px;font-family:var(--display);letter-spacing:.24em;text-transform:uppercase;font-size:.76rem;color:var(--brass);border-bottom:1px solid var(--brass);padding-bottom:3px}
+.officers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(18px,3vw,32px)}
+.claude{margin-top:clamp(18px,3vw,32px);background:var(--espresso);border:1px solid var(--brass);box-shadow:inset 0 0 0 5px var(--espresso),inset 0 0 0 6px rgba(185,154,95,.5);padding:clamp(30px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(22px,4vw,56px);align-items:start}
+.claude .caps{color:var(--brass)}
+.claude h3{font-family:var(--display);font-weight:300;font-size:clamp(2.6rem,8vw,4.4rem);letter-spacing:.1em;line-height:1;margin:14px 0 6px;background:linear-gradient(180deg,#ead9ae,#b99a5f 55%,#8a6c36);-webkit-background-clip:text;background-clip:text;color:transparent}
+.claude h3+small{font-family:var(--serif-kr);letter-spacing:.08em;color:var(--paper);font-size:.95rem}
+.claude p{margin-top:18px;color:rgba(242,236,223,.76);font-size:.96rem}
+.claude dl{border-top:1px solid rgba(185,154,95,.35)}
+.claude dl div{display:flex;gap:18px;padding:13px 0;border-bottom:1px solid rgba(185,154,95,.2);align-items:baseline}
+.claude dt{font-family:var(--display);letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;color:var(--brass);flex:0 0 84px}
+.claude dd{font-size:.92rem;color:rgba(242,236,223,.82)}
 
 /* 히어로 */
 .hero{position:relative;background:var(--leather) var(--mono-pattern);padding:clamp(18px,3vw,34px)}
@@ -182,7 +200,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
 </head>
 <body>
 
-<div class="ribbon"><span class="caps">AI Maison · Paju, Korea</span></div>
+<div class="ribbon"><span class="caps">Marketing House · Paju, Korea</span></div>
 
 <header>
   <nav class="nav" aria-label="주요 메뉴">
@@ -192,7 +210,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
     <ul>
       <li><a href="#maison">Maison</a></li>
       <li><a href="#goods">Leather</a></li>
-      <li><a href="#collections">Collections</a></li>
+      <li><a href="#collections">Business</a></li>
       <li><a href="#atelier">Atelier</a></li>
     </ul>
   </nav>
@@ -206,10 +224,10 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
       <p class="wordmark-sub" aria-hidden="true">HOLDINGS</p>
       <div class="rule" aria-hidden="true"><i></i></div>
       <h1>기술을 한 땀씩,<br>명품처럼 짓습니다.</h1>
-      <p class="lead">가죽 카드 월렛에서 채널, 앱, 자동화, 교육까지. 유니크제 홀딩스는 사람의 감각과 AI의 손을 함께 써서, 오래 쓰이는 것만 만듭니다.</p>
+      <p class="lead">유니크제 홀딩스는 마케팅 회사입니다. 마케팅, 휴대폰 액세서리, 앱 제작, AI Everything. 네 가지 사업을 사람의 감각과 AI의 손으로 짓습니다.</p>
       <div class="btns">
         <a class="btn" href="#goods">제품 보기</a>
-        <a class="btn ghost" href="#collections">AI 사업 보기</a>
+        <a class="btn ghost" href="#collections">네 가지 사업</a>
       </div>
     </div>
   </div>
@@ -221,12 +239,12 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
         <h2>하나뿐인 것을 <em>만드는 집</em></h2>
       </div>
       <div class="maison">
-        <p class="quote">가죽을 고르고 한 땀씩 꿰매 카드 월렛을 만들듯, 우리는 콘텐츠와 소프트웨어도 한 줄씩 다듬습니다. 빨리 만드는 일은 AI가 맡고, 무엇을 남길지는 사람이 정합니다.</p>
+        <p class="quote">가죽을 고르고 한 땀씩 꿰매 카드 월렛을 만들듯, 우리는 브랜드의 이야기와 소프트웨어도 한 줄씩 다듬습니다. 빨리 만드는 일은 AI가 맡고, 무엇을 남길지는 사람이 정합니다.</p>
         <ul class="facts">
           <li><span>House</span><b>유니크제 홀딩스 UNIQZE HOLDINGS</b></li>
-          <li><span>Métier</span><b>컴퓨터 프로그래밍 서비스업</b></li>
+          <li><span>Métier</span><b>마케팅 회사</b></li>
           <li><span>Atelier</span><b>경기도 파주시</b></li>
-          <li><span>Signature</span><b>가죽 소품 · AI 기반 제작과 운영</b></li>
+          <li><span>Signature</span><b>마케팅 · 휴대폰 액세서리 · 앱 제작 · AI Everything</b></li>
         </ul>
       </div>
     </div>
@@ -237,7 +255,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
       <div class="sec-head">
         <span class="caps">La Maroquinerie</span>
         <h2>손에 닿는 <em>UNIQZE</em></h2>
-        <p>유니크제의 대표 제품은 휴대폰 뒷면에 붙여 쓰는 가죽 카드 월렛입니다.</p>
+        <p>휴대폰 액세서리 사업의 대표 제품은 휴대폰 뒷면에 붙여 쓰는 가죽 카드 월렛입니다.</p>
       </div>
 
       <div class="feature">
@@ -279,23 +297,32 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
           <figcaption><b>Stand</b>휴대폰을 가로로 세운 모습</figcaption>
         </figure>
       </div>
+
+      <div class="shop">
+        <span class="caps">Boutique · 네이버 스마트스토어</span>
+        <div class="btns">
+          <a class="btn dark" href="https://naver.me/GwfiXqEL" target="_blank" rel="noopener">제품 Ⅰ 구매하기</a>
+          <a class="btn dark" href="https://naver.me/F5stJUKU" target="_blank" rel="noopener">제품 Ⅱ 구매하기</a>
+        </div>
+        <p>naver.me/GwfiXqEL · naver.me/F5stJUKU</p>
+      </div>
     </div>
   </section>
 
   <section class="collections" id="collections">
     <div class="wrap">
       <div class="sec-head">
-        <span class="caps">Les Collections</span>
-        <h2>다섯 개의 <em>라인</em></h2>
-        <p>제품 밖에서 유니크제 홀딩스가 AI와 함께 직접 만들고 운영하는 일들입니다.</p>
+        <span class="caps">Les Quatre Métiers</span>
+        <h2>네 가지 <em>사업</em></h2>
+        <p>유니크제 홀딩스는 마케팅 회사입니다. 마케팅을 중심으로 네 가지 사업을 직접 만들고 운영합니다.</p>
       </div>
 
       <article class="line">
         <div class="no"><small>N°</small>01</div>
         <div class="line-body">
-          <h3>Media &amp; Marketing<span>채널 운영 · 마케팅</span></h3>
+          <h3>Marketing<span>마케팅</span></h3>
           <div>
-            <p>기획부터 촬영 대본, 편집, 업로드, 성과 분석까지 한 흐름으로 운영합니다. 매장과 브랜드의 마케팅도 같은 방식으로 맡습니다.</p>
+            <p>유니크제의 본업입니다. 채널 기획부터 콘텐츠 제작, 업로드, 성과 분석까지 한 흐름으로 운영하고, 매장과 브랜드의 마케팅도 같은 방식으로 맡습니다.</p>
             <ul class="tags"><li>유튜브</li><li>인스타그램</li><li>쓰레드</li><li>블로그</li><li>당근</li><li>매장 마케팅</li></ul>
           </div>
         </div>
@@ -304,10 +331,11 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
       <article class="line">
         <div class="no"><small>N°</small>02</div>
         <div class="line-body">
-          <h3>App Atelier<span>앱 제작</span></h3>
+          <h3>Mobile Accessories<span>휴대폰 액세서리</span></h3>
           <div>
-            <p>필요한 앱이 없으면 직접 만듭니다. 아이와 함께하는 게임부터 매일 쓰는 생활 도구까지, 쓰는 사람 한 명을 떠올리며 짓습니다.</p>
-            <ul class="tags"><li>게임</li><li>일상</li><li>실생활 도구</li><li>안드로이드</li><li>웹</li></ul>
+            <p>UNIQZE 이름으로 내놓는 가죽 소품. 휴대폰 뒷면에 붙이는 카드 월렛을 세 가지 색으로 만들어 판매합니다.</p>
+            <ul class="tags"><li>카드 월렛</li><li>스탠드</li><li>토프 · 그린 · 네이비</li></ul>
+            <a class="more" href="#goods">제품 보기</a>
           </div>
         </div>
       </article>
@@ -315,10 +343,10 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
       <article class="line">
         <div class="no"><small>N°</small>03</div>
         <div class="line-body">
-          <h3>Automation<span>게임 자동화 · 매크로</span></h3>
+          <h3>App Studio<span>APP 제작</span></h3>
           <div>
-            <p>반복되는 조작과 업무를 대신 해 주는 자동화를 만듭니다. 사람은 재미있는 부분에만 시간을 씁니다.</p>
-            <ul class="tags"><li>게임 자동화</li><li>매크로</li><li>업무 자동화</li><li>예약 실행</li></ul>
+            <p>필요한 앱이 없으면 직접 만듭니다. 게임부터 매일 쓰는 생활 도구까지, 쓰는 사람 한 명을 떠올리며 짓습니다.</p>
+            <ul class="tags"><li>게임</li><li>일상</li><li>실생활 도구</li><li>안드로이드</li><li>웹</li></ul>
           </div>
         </div>
       </article>
@@ -326,21 +354,10 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
       <article class="line">
         <div class="no"><small>N°</small>04</div>
         <div class="line-body">
-          <h3>AI Education<span>AI 화상영어</span></h3>
+          <h3>AI Everything<span>AI 에브리띵</span></h3>
           <div>
-            <p>AI 원어민 선생님과 얼굴을 보며 이야기하는 화상 영어. 아이의 속도에 맞춰 기다려 주고, 매일 같은 자리에서 반겨 줍니다.</p>
-            <ul class="tags"><li>AI 화상영어</li><li>어린이 회화</li><li>영상 통화형</li></ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="line">
-        <div class="no"><small>N°</small>05</div>
-        <div class="line-body">
-          <h3>Sur Mesure<span>맞춤 제작</span></h3>
-          <div>
-            <p>위 네 라인에 없는 일도 만듭니다. AI로 풀 수 있는 문제라면 한 사람을 위한 한 점으로 제작합니다.</p>
-            <ul class="tags"><li>AI 영상</li><li>AI 이미지</li><li>맞춤 도구</li></ul>
+            <p>AI로 풀 수 있는 일이라면 무엇이든. 반복 조작을 대신하는 자동화, 얼굴을 보며 말하는 AI 화상영어, AI 영상과 이미지, 한 사람을 위한 맞춤 도구를 만듭니다.</p>
+            <ul class="tags"><li>게임 자동화 · 매크로</li><li>AI 화상영어</li><li>AI 영상 · 이미지</li><li>업무 자동화</li><li>맞춤 제작</li></ul>
           </div>
         </div>
       </article>
@@ -367,23 +384,37 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
     <div class="wrap">
       <div class="sec-head">
         <span class="caps">L'Atelier</span>
-        <h2>사람 한 명, <em>AI 한 명</em></h2>
-        <p style="color:rgba(242,236,223,.76)">유니크제 홀딩스의 공방은 작습니다. 대신 쉬지 않습니다.</p>
+        <h2>두 사람, <em>그리고 Claude</em></h2>
+        <p style="color:rgba(242,236,223,.76)">유니크제 홀딩스는 두 명이 이끕니다. 그 곁에 하우스의 지성이 있습니다.</p>
       </div>
-      <div class="members">
-        <article class="member core">
-          <div class="seal" aria-hidden="true">C</div>
-          <span class="caps">Core Member · AI</span>
-          <h3>Claude<small>핵심 멤버 · 기획 / 개발 / 디자인 / 운영</small></h3>
-          <p>Anthropic이 만든 AI. 유니크제 홀딩스의 모든 라인에서 설계하고, 코드를 쓰고, 영상을 편집하고, 채널을 돌봅니다. 도구가 아닌 동료로 일합니다.</p>
-        </article>
+      <div class="officers">
         <article class="member">
           <div class="seal mark" aria-hidden="true"></div>
-          <span class="caps">Founder</span>
-          <h3>대표<small>방향 · 감각 · 최종 결정</small></h3>
-          <p>무엇을 만들지, 무엇을 버릴지 정합니다. 직접 쓰고 싶은 것만 세상에 내놓는다는 원칙을 지킵니다.</p>
+          <span class="caps">Chief Executive Officer</span>
+          <h3>UNIQUE<small>CEO · 최고경영자</small></h3>
+          <p>무엇을 만들지, 무엇을 버릴지 정합니다. 브랜드의 방향과 감각, 최종 결정을 맡습니다.</p>
+        </article>
+        <article class="member">
+          <div class="seal" aria-hidden="true">Y</div>
+          <span class="caps">Chief Financial Officer</span>
+          <h3>YOUM<small>CFO · 최고재무책임자</small></h3>
+          <p>숫자로 하우스를 지킵니다. 재무와 살림, 사업의 균형을 맡습니다.</p>
         </article>
       </div>
+      <article class="claude">
+        <div>
+          <span class="caps">L'Intelligence de la Maison</span>
+          <h3>Claude</h3>
+          <small>하우스 인텔리전스 · by Anthropic</small>
+          <p>직원이 아닙니다. 유니크제의 작업대 한가운데 놓인, 하우스에서 가장 정교한 도구입니다. 장인이 평생 한 자루의 칼을 길들이듯, 유니크제는 Claude와 함께 생각하고 함께 만듭니다. 네 가지 사업의 모든 결과물에 그 손길이 닿아 있습니다.</p>
+        </div>
+        <dl>
+          <div><dt>Esprit</dt><dd>기획과 전략. 생각을 함께 다듬습니다</dd></div>
+          <div><dt>Main</dt><dd>앱과 자동화의 코드를 씁니다</dd></div>
+          <div><dt>Œil</dt><dd>디자인, 영상, 문장을 짓습니다</dd></div>
+          <div><dt>Veille</dt><dd>채널과 숫자를 밤낮없이 살핍니다</dd></div>
+        </dl>
+      </article>
     </div>
   </section>
 
@@ -404,16 +435,15 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
     </div>
     <div>
       <span class="caps">House</span>
-      <p>컴퓨터 프로그래밍 서비스업<br>경기도 파주시</p>
+      <p>마케팅 회사<br>경기도 파주시</p>
     </div>
     <div>
-      <span class="caps">Collections</span>
+      <span class="caps">Métiers</span>
       <ul>
-        <li>가죽 카드 월렛</li>
-        <li>채널 운영 · 마케팅</li>
-        <li>앱 제작</li>
-        <li>자동화 · 매크로</li>
-        <li>AI 화상영어</li>
+        <li>마케팅</li>
+        <li>휴대폰 액세서리</li>
+        <li>APP 제작</li>
+        <li>AI Everything</li>
       </ul>
     </div>
   </div>
