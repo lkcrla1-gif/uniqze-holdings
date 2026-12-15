@@ -82,6 +82,8 @@ header{position:sticky;top:0;z-index:10;background:rgba(19,34,61,.97);backdrop-f
 
 .feature.case{margin-top:clamp(40px,7vw,80px)}
 .colors.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.btns.stack{flex-direction:column;align-items:center}
+.btns.stack .btn{width:min(100%,340px);text-align:center}
 .shop{margin-top:clamp(34px,6vw,64px);text-align:center;border-top:1px solid rgba(19,34,61,.2);padding-top:clamp(28px,5vw,48px)}
 .shop .caps{color:var(--oxblood)}
 .shop .btns{margin-top:20px}
@@ -377,15 +379,6 @@ header,.collections,footer,.band{background-image:var(--grain)}
         </figure>
       </div>
 
-      <div class="shop">
-        <span class="caps">Boutique · 네이버 스마트스토어</span>
-        <div class="btns">
-          <a class="btn dark" href="https://naver.me/GwfiXqEL" target="_blank" rel="noopener">맥세이프 카드지갑 구매하기 1</a>
-          <a class="btn dark" href="https://naver.me/F5stJUKU" target="_blank" rel="noopener">맥세이프 카드지갑 구매하기 2</a>
-        </div>
-        <p>naver.me/GwfiXqEL · naver.me/F5stJUKU</p>
-      </div>
-
       <div class="feature case">
         <img src="assets/case-natural.jpg" alt="맥세이프 링이 있는 투명 휴대폰 케이스를 씌운 아이폰 앞뒤 모습" width="900" height="900" loading="lazy">
         <div>
@@ -412,12 +405,12 @@ header,.collections,footer,.band{background-image:var(--grain)}
 
       <div class="shop">
         <span class="caps">Boutique · 네이버 스마트스토어</span>
-        <div class="btns">
-          <a class="btn dark" href="https://naver.me/F1aHkB1M" target="_blank" rel="noopener">휴대폰 맥세이프 케이스 구매하기 3</a>
+        <div class="btns stack">
+          <a class="btn dark" href="https://naver.me/GwfiXqEL" target="_blank" rel="noopener">맥세이프 카드지갑 구매하기</a>
+          <a class="btn dark" href="https://naver.me/F1aHkB1M" target="_blank" rel="noopener">맥세이프 케이스 구매하기</a>
         </div>
-        <p>naver.me/F1aHkB1M</p>
       </div>
-    </div>    </div>
+    </div>
   </section>
 
   <section class="collections" id="collections">
