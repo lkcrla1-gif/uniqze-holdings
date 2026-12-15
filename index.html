@@ -230,6 +230,44 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
   .facts li{flex-direction:column;gap:4px}
   .facts b{text-align:left}
 }
+
+/* ── 다듬기: 가죽 결, 눌러 찍은 모노그램, 두 줄 스티치 ── */
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E")}
+header,.collections,footer,.band{background-image:var(--grain)}
+.hero,.atelier{position:relative;isolation:isolate;background:#17593a var(--grain)}
+.hero::before,.atelier::before{content:"";position:absolute;inset:0;z-index:-1;background:url(assets/pattern.png) center top/150px auto;opacity:.16}
+.hero-frame{border-color:rgba(230,221,210,.8);outline:1px solid rgba(230,221,210,.22);outline-offset:-9px;padding-top:clamp(64px,12vw,150px);padding-bottom:clamp(56px,9vw,110px)}
+.hero .logo{filter:drop-shadow(0 1px 0 rgba(0,0,0,.28)) drop-shadow(0 14px 26px rgba(0,0,0,.22));width:min(60vw,380px)}
+.hero h1{font-size:clamp(1.55rem,4.8vw,2.9rem);letter-spacing:.06em}
+.btn{padding:16px 34px;font-size:.76rem;position:relative}
+.swatches{list-style:none;display:flex;justify-content:center;gap:clamp(22px,6vw,46px);margin-top:clamp(40px,7vw,64px)}
+.swatches li{display:grid;justify-items:center;gap:10px;font-family:var(--display);font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:#e6ddd2}
+.swatches li::before{content:"";width:30px;height:40px;border-radius:5px 5px 7px 7px;background:var(--c);box-shadow:inset 0 0 0 3px var(--c),inset 0 0 0 4px rgba(255,255,255,.4),0 8px 16px rgba(0,0,0,.28)}
+.band{background-color:var(--espresso);border-top:1px solid rgba(188,171,152,.3);border-bottom:1px solid rgba(188,171,152,.3);overflow:hidden;padding:15px 0}
+.band-track{display:flex;align-items:center;gap:30px;width:max-content;font-family:var(--display);font-style:italic;font-size:clamp(1.05rem,3vw,1.4rem);color:var(--brass);white-space:nowrap}
+.band-track i{width:6px;height:6px;border:1px solid var(--brass);transform:rotate(45deg);flex:none}
+@media (prefers-reduced-motion:no-preference){.band-track{animation:band 46s linear infinite}@keyframes band{to{transform:translateX(-50%)}}}
+.sec-head .caps::before{content:"";display:inline-block;width:36px;height:1px;background:currentColor;vertical-align:middle;margin-right:14px}
+.sec-head h2{font-size:clamp(2.3rem,7vw,4.8rem)}
+.goods{background:#f7f5f0}
+.goods img{mix-blend-mode:multiply}
+.colors figure{overflow:hidden}
+.colors img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.colors figure:hover img{transform:scale(1.05)}
+.details figure{background:#fff;border:1px solid rgba(19,34,61,.14);box-shadow:0 18px 40px -28px rgba(19,34,61,.45)}
+.details figure img{mix-blend-mode:normal}
+.feature{border:0;padding:0}
+.feature dl{border-top-color:rgba(19,34,61,.3)}
+.maison .quote{border-left:1px solid var(--oxblood);padding-left:clamp(16px,3vw,30px)}
+.line{transition:background .5s}
+.line:hover{background:rgba(188,171,152,.05)}
+.line .no{color:transparent;-webkit-text-stroke:1px var(--brass)}
+.member{transition:transform .6s cubic-bezier(.2,.7,.2,1),border-color .6s}
+.member:hover{transform:translateY(-4px);border-color:var(--brass)}
+.claude{box-shadow:inset 0 0 0 5px #d97757,inset 0 0 0 6px rgba(255,255,255,.7),0 30px 60px -30px rgba(0,0,0,.6)}
+.closing{position:relative}
+.closing h2{font-size:clamp(1.6rem,5vw,3rem)}
+.address{border:1px solid var(--ink);outline:1px dashed rgba(19,34,61,.45);outline-offset:5px}
 </style>
 </head>
 <body>
@@ -243,7 +281,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
     </a>
     <ul>
       <li><a href="#maison">Maison</a></li>
-      <li><a href="#goods">Leather</a></li>
+      <li><a href="#goods">Products</a></li>
       <li><a href="#collections">Business</a></li>
       <li><a href="#atelier">Atelier</a></li>
     </ul>
@@ -263,8 +301,15 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
         <a class="btn" href="#goods">제품 보기</a>
         <a class="btn ghost" href="#collections">다섯 가지 사업</a>
       </div>
+      <ul class="swatches" aria-label="UNIQZE의 세 가지 색">
+        <li style="--c:#b3a291">Taupe</li>
+        <li style="--c:#1f7a48">Green</li>
+        <li style="--c:#27457a">Navy</li>
+      </ul>
     </div>
   </div>
+
+  <div class="band" aria-hidden="true"><div class="band-track"><span>Marketing</span><i></i><span>Mobile Accessories</span><i></i><span>App Studio</span><i></i><span>AI Everything</span><i></i><span>AI Finance</span><i></i><span>Marketing</span><i></i><span>Mobile Accessories</span><i></i><span>App Studio</span><i></i><span>AI Everything</span><i></i><span>AI Finance</span><i></i><span>Marketing</span><i></i><span>Mobile Accessories</span><i></i><span>App Studio</span><i></i><span>AI Everything</span><i></i><span>AI Finance</span><i></i><span>Marketing</span><i></i><span>Mobile Accessories</span><i></i><span>App Studio</span><i></i><span>AI Everything</span><i></i><span>AI Finance</span><i></i></div></div>
 
   <section class="light" id="maison">
     <div class="wrap">
@@ -287,7 +332,7 @@ footer{background:var(--espresso);padding:clamp(40px,6vw,70px) var(--gutter) 34p
   <section class="goods" id="goods">
     <div class="wrap">
       <div class="sec-head">
-        <span class="caps">La Maroquinerie</span>
+        <span class="caps">Les Accessoires</span>
         <h2>손에 닿는 <em>UNIQZE</em></h2>
         <p>휴대폰 액세서리 사업의 제품은 두 가지입니다. 맥세이프 카드지갑과 맥세이프 휴대폰 케이스.</p>
       </div>
