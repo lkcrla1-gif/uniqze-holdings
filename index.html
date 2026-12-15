@@ -310,6 +310,15 @@ body{font-weight:400}
 .facts b{font-weight:500;font-size:1.02rem}
 .sec-head p,.closing h2{font-weight:400}
 .light .sec-head .caps,.goods .sec-head .caps{color:#6b5d4d}
+.atelier .wrap{padding:clamp(26px,4vw,48px) clamp(16px,4vw,48px)}
+.atelier .sec-head{margin-bottom:clamp(16px,2.4vw,28px)}
+.atelier .sec-head h2{font-size:clamp(1.3rem,3.6vw,2rem)}
+.officers{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,22px);max-width:640px}
+.officers .member{padding:clamp(14px,2.4vw,24px);display:flex;align-items:center;gap:12px}
+.officers .seal,.officers .seal:not(.mark){width:40px;height:40px;flex:none;font-size:1.5rem;padding-bottom:2px;margin:0}
+.officers .member h3{font-size:clamp(1.05rem,3vw,1.35rem);margin:0;line-height:1.2}
+.officers .member h3 small{display:block;font-size:.68rem;letter-spacing:.04em;margin-top:3px}
+@media (max-width:520px){.officers .member{flex-direction:column;align-items:flex-start;gap:8px}}
 </style>
 </head>
 <body>
@@ -438,20 +447,15 @@ body{font-weight:400}
       <div class="sec-head">
         <span class="caps">L'Atelier</span>
         <h2>하우스를 이끄는 <em>두 사람</em></h2>
-        <p style="color:rgba(242,236,223,.76)">유니크제 홀딩스는 두 명이 이끕니다.</p>
       </div>
       <div class="officers">
         <article class="member">
           <div class="seal" aria-hidden="true">J</div>
-          <span class="caps">Chief Executive Officer</span>
           <h3>JIN<small>CEO · 최고경영자</small></h3>
-          <p>무엇을 만들지, 무엇을 버릴지 정합니다. 브랜드의 방향과 감각, 최종 결정을 맡습니다.</p>
         </article>
         <article class="member">
           <div class="seal" aria-hidden="true">S</div>
-          <span class="caps">Chief Financial Officer</span>
           <h3>SUN<small>CFO · 최고재무책임자</small></h3>
-          <p>숫자로 하우스를 지킵니다. 재무와 살림, 사업의 균형을 맡습니다.</p>
         </article>
       </div>
     </div>
