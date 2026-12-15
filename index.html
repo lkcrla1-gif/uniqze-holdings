@@ -20,10 +20,10 @@
   --oxblood:#1b6a40;
   --brass:#bcab98;
   --brass-soft:#8a7a69;
-  --ivory:#f5f2ec;
+  --ivory:#ece8df;
   --paper:#e6e0d7;
-  --ink:#13223d;
-  --ink-soft:#5b6272;
+  --ink:#1e2a3f;
+  --ink-soft:#4a5262;
   --display:"Cormorant Garamond","Noto Serif KR","Times New Roman",serif;
   --serif-kr:"Noto Serif KR","Cormorant Garamond","Batang",serif;
   --body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
@@ -258,7 +258,7 @@ header,.collections,footer,.band{background-image:var(--grain)}
 @media (prefers-reduced-motion:no-preference){.band-track{animation:band 46s linear infinite}@keyframes band{to{transform:translateX(-50%)}}}
 .sec-head .caps::before{content:"";display:inline-block;width:36px;height:1px;background:currentColor;vertical-align:middle;margin-right:14px}
 .sec-head h2{font-size:clamp(2.3rem,7vw,4.8rem)}
-.goods{background:#f7f5f0}
+.goods{background:#f1eee7}
 .goods img{mix-blend-mode:multiply}
 .colors figure{overflow:hidden}
 .colors img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -295,6 +295,13 @@ header,.collections,footer,.band{background-image:var(--grain)}
 .b.main .tags li,.b.main .tags li:first-child{border-color:rgba(255,255,255,.55);color:#fff}
 @media (max-width:760px){.biz{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .seal:not(.mark){font-size:2.9rem;line-height:1;padding-bottom:4px}
+/* 읽기 편하게: 눈부심을 낮춘 바탕, 조금 더 굵은 글자 */
+body{font-weight:400}
+.maison .quote{font-weight:400;font-size:clamp(1.15rem,3vw,1.7rem);line-height:1.8}
+.facts span{font-size:.8rem;color:var(--ink-soft);font-weight:500}
+.facts b{font-weight:500;font-size:1.02rem}
+.sec-head p,.closing h2{font-weight:400}
+.light .sec-head .caps,.goods .sec-head .caps{color:#6b5d4d}
 </style>
 </head>
 <body>
