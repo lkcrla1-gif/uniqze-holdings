@@ -317,8 +317,10 @@ body{font-weight:400}
 .officers .member{padding:clamp(14px,2.4vw,24px);display:flex;align-items:center;gap:12px}
 .officers .seal,.officers .seal:not(.mark){width:40px;height:40px;flex:none;font-size:1.5rem;padding-bottom:2px;margin:0}
 .officers .member h3{font-size:clamp(1.05rem,3vw,1.35rem);margin:0;line-height:1.2}
+.officers .member{flex-wrap:wrap}
+.officers .member p{flex-basis:100%;margin:0;font-size:.8rem;line-height:1.55;opacity:.85}
 .officers .member h3 small{display:block;font-size:.68rem;letter-spacing:.04em;margin-top:3px}
-@media (max-width:520px){.officers .member{flex-direction:column;align-items:flex-start;gap:8px}}
+@media (max-width:520px){.officers .member{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:8px}.officers .member p{flex-basis:auto}}
 </style>
 </head>
 <body>
@@ -450,12 +452,12 @@ body{font-weight:400}
       </div>
       <div class="officers">
         <article class="member">
-          <div class="seal" aria-hidden="true">J</div>
           <h3>JIN<small>CEO · 최고경영자</small></h3>
+          <p>브랜드의 방향과 최종 결정을 맡습니다.</p>
         </article>
         <article class="member">
-          <div class="seal" aria-hidden="true">S</div>
           <h3>SUN<small>CFO · 최고재무책임자</small></h3>
+          <p>재무와 사업의 균형을 맡습니다.</p>
         </article>
       </div>
     </div>
