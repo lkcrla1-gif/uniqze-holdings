@@ -68,7 +68,8 @@ header{position:sticky;top:0;z-index:10;background:rgba(23,17,14,.94);backdrop-f
 .feature dl div{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid rgba(36,26,21,.12);align-items:baseline}
 .feature dt{font-family:var(--display);letter-spacing:.26em;text-transform:uppercase;font-size:.72rem;color:var(--ink-soft);flex:0 0 76px}
 .feature dd{font-size:.93rem}
-.colors{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,28px);margin-top:clamp(26px,5vw,56px)}
+.feature>*,.colors>*,.details>*{min-width:0}
+.colors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,28px);margin-top:clamp(26px,5vw,56px)}
 .colors figure,.details figure{display:grid;gap:8px;text-align:center}
 .colors figcaption b{display:block;font-family:var(--display);font-weight:400;letter-spacing:.22em;text-transform:uppercase;font-size:clamp(.72rem,2.2vw,.95rem)}
 .colors figcaption span{font-size:clamp(.7rem,2vw,.82rem);color:var(--ink-soft)}
