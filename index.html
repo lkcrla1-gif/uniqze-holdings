@@ -327,11 +327,18 @@ body{font-weight:400}
 .b .tags{margin-top:10px;gap:6px}
 .b .tags li,.b .tags li:first-child{font-size:.74rem;padding:4px 10px;border-color:rgba(188,171,152,.45);color:var(--paper)}
 @media (max-width:560px){.biz{grid-template-columns:1fr}}
+.ribbon{position:relative}
+.lang{position:absolute;right:var(--gutter);top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:8px}
+.lang i{width:1px;height:10px;background:currentColor;opacity:.4}
+.lang button{font:inherit;font-family:var(--display);font-size:.74rem;letter-spacing:.14em;background:none;border:0;padding:6px 2px;cursor:pointer;color:inherit;opacity:.5}
+.lang button[aria-pressed="true"]{opacity:1;font-weight:500;border-bottom:1px solid currentColor}
+@media (max-width:560px){.ribbon{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-left:16px;padding-right:16px;text-align:left}.ribbon .caps{font-size:.56rem;letter-spacing:.16em}.lang{position:static;transform:none}}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] .b h3,html[lang="en"] .prod h3{font-family:var(--display)}
 </style>
 </head>
 <body>
 
-<div class="ribbon"><span class="caps">Marketing House · Paju, Korea</span></div>
+<div class="ribbon"><span class="caps">Marketing House · Paju, Korea</span><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="ko" aria-pressed="true">KO</button><i></i><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div>
 
 <header>
   <nav class="nav" aria-label="주요 메뉴">
@@ -350,15 +357,15 @@ body{font-weight:400}
 <main id="top">
   <div class="hero">
     <div class="hero-frame">
-      <p class="caps est">유니크제 홀딩스</p>
+      <p class="caps est" data-en="Uniqze Holdings">유니크제 홀딩스</p>
       <div class="logo" role="img" aria-label="UNIQZE 로고"></div>
       <p class="wordmark-sub" aria-hidden="true">HOLDINGS</p>
       <div class="rule" aria-hidden="true"><i></i></div>
-      <h1>기술을 한 땀씩,<br>명품처럼 짓습니다.</h1>
-      <p class="lead">마케팅, 모바일 액세서리, 소프트웨어, 파이낸셜. 유니크제 홀딩스의 네 개 사업 부문입니다.</p>
+      <h1 data-en="Technology, crafted<br>stitch by stitch.">기술을 한 땀씩,<br>명품처럼 짓습니다.</h1>
+      <p class="lead" data-en="Marketing, Mobile Accessories, Software and Financial. The business portfolio of Uniqze Holdings.">마케팅, 모바일 액세서리, 소프트웨어, 파이낸셜. 유니크제 홀딩스의 비즈니스 포트폴리오입니다.</p>
       <div class="btns">
-        <a class="btn" href="#goods">제품 보기</a>
-        <a class="btn ghost" href="#collections">사업 부문</a>
+        <a class="btn" href="#goods" data-en="View Products">제품 보기</a>
+        <a class="btn ghost" href="#collections" data-en="Portfolio">포트폴리오</a>
       </div>
     </div>
   </div>
@@ -369,36 +376,36 @@ body{font-weight:400}
     <div class="wrap">
       <div class="sec-head">
         <span class="caps">What We Do</span>
-        <h2>사업 <em>부문</em></h2>
+        <h2 data-en="Business <em>Portfolio</em>">비즈니스 <em>포트폴리오</em></h2>
       </div>
       <div class="biz">
         <article class="b">
           <span class="n">01</span>
           <small>UNIQZE Marketing</small>
-          <h3>유니크제 마케팅</h3>
-          <p>디지털 마케팅 에이전시</p>
-          <ul class="tags"><li>SNS 채널 운영 대행</li><li>숏폼 · 브랜디드 콘텐츠</li><li>퍼포먼스 마케팅</li><li>로컬 마케팅</li><li>웹사이트 구축</li></ul>
+          <h3 data-en="Uniqze Marketing">유니크제 마케팅</h3>
+          <p data-en="Digital Marketing Agency">디지털 마케팅 에이전시</p>
+          <ul class="tags"><li data-en="Social Media Management">SNS 채널 운영 대행</li><li data-en="Short-form &amp; Branded Content">숏폼 · 브랜디드 콘텐츠</li><li data-en="Performance Marketing">퍼포먼스 마케팅</li><li data-en="Local Marketing">로컬 마케팅</li><li data-en="Website Development">웹사이트 구축</li></ul>
         </article>
         <article class="b">
           <span class="n">02</span>
           <small>UNIQZE Mobile Accessories</small>
-          <h3>유니크제 모바일 액세서리</h3>
-          <p>자체 브랜드 D2C 커머스</p>
-          <ul class="tags"><li>맥세이프 카드지갑</li><li>맥세이프 케이스</li><li>온라인 스토어 운영</li></ul>
+          <h3 data-en="Uniqze Mobile Accessories">유니크제 모바일 액세서리</h3>
+          <p data-en="Private-Label D2C Commerce">자체 브랜드 D2C 커머스</p>
+          <ul class="tags"><li data-en="MagSafe Card Wallet">맥세이프 카드지갑</li><li data-en="MagSafe Case">맥세이프 케이스</li><li data-en="Online Store Operations">온라인 스토어 운영</li></ul>
         </article>
         <article class="b">
           <span class="n">03</span>
           <small>UNIQZE Software</small>
-          <h3>유니크제 소프트웨어</h3>
-          <p>앱 · AI 솔루션 개발</p>
-          <ul class="tags"><li>모바일 앱 · 게임 개발</li><li>업무 자동화(RPA)</li><li>에듀테크</li><li>생성형 AI 영상</li></ul>
+          <h3 data-en="Uniqze Software">유니크제 소프트웨어</h3>
+          <p data-en="App &amp; AI Solution Development">앱 · AI 솔루션 개발</p>
+          <ul class="tags"><li data-en="Mobile App &amp; Game Development">모바일 앱 · 게임 개발</li><li data-en="Process Automation (RPA)">업무 자동화(RPA)</li><li data-en="EdTech">에듀테크</li><li data-en="Generative AI Video">생성형 AI 영상</li></ul>
         </article>
         <article class="b">
           <span class="n">04</span>
           <small>UNIQZE Financial</small>
-          <h3>유니크제 파이낸셜</h3>
-          <p>핀테크 · AI 투자 솔루션</p>
-          <ul class="tags"><li>투자 분석 리서치</li><li>퀀트 전략</li><li>오토 트레이딩</li><li>포트폴리오 모니터링</li></ul>
+          <h3 data-en="Uniqze Financial">유니크제 파이낸셜</h3>
+          <p data-en="Fintech &amp; AI Investment Solutions">핀테크 · AI 투자 솔루션</p>
+          <ul class="tags"><li data-en="Investment Research">투자 분석 리서치</li><li data-en="Quant Strategy">퀀트 전략</li><li data-en="Automated Trading">오토 트레이딩</li><li data-en="Portfolio Monitoring">포트폴리오 모니터링</li></ul>
         </article>
       </div>
     </div>
@@ -408,14 +415,14 @@ body{font-weight:400}
     <div class="wrap">
       <div class="sec-head">
         <span class="caps">La Maison</span>
-        <h2>하나뿐인 것을 <em>만드는 집</em></h2>
+        <h2 data-en="The house of <em>one of a kind</em>">하나뿐인 것을 <em>만드는 집</em></h2>
       </div>
       <div class="maison">
-        <p class="quote">가죽을 고르고 한 땀씩 꿰매 카드 월렛을 만들듯, 우리는 브랜드의 이야기와 소프트웨어도 한 줄씩 다듬습니다. 빨리 만드는 일은 AI가 맡고, 무엇을 남길지는 사람이 정합니다.</p>
+        <p class="quote" data-en="Just as a card wallet is made by choosing the leather and sewing it stitch by stitch, we refine brand stories and software line by line. AI handles the speed. People decide what stays.">가죽을 고르고 한 땀씩 꿰매 카드 월렛을 만들듯, 우리는 브랜드의 이야기와 소프트웨어도 한 줄씩 다듬습니다. 빨리 만드는 일은 AI가 맡고, 무엇을 남길지는 사람이 정합니다.</p>
         <ul class="facts">
-          <li><span>House</span><b>유니크제 홀딩스 UNIQZE HOLDINGS</b></li>
-          <li><span>Métier</span><b>마케팅 회사</b></li>
-          <li><span>Atelier</span><b>경기도 파주시</b></li>
+          <li><span>House</span><b data-en="UNIQZE HOLDINGS">유니크제 홀딩스 UNIQZE HOLDINGS</b></li>
+          <li><span>Métier</span><b data-en="Marketing Company">마케팅 회사</b></li>
+          <li><span>Atelier</span><b data-en="Paju, Gyeonggi-do, Korea">경기도 파주시</b></li>
           <li><span>Signature</span><b>Marketing · Mobile Accessories · Software · Financial</b></li>
         </ul>
       </div>
@@ -426,20 +433,20 @@ body{font-weight:400}
     <div class="wrap">
       <div class="sec-head">
         <span class="caps">Les Accessoires</span>
-        <h2>손에 닿는 <em>UNIQZE</em></h2>
+        <h2 data-en="<em>UNIQZE</em> in your hand">손에 닿는 <em>UNIQZE</em></h2>
       </div>
       <div class="pair">
         <article class="prod">
           <img src="assets/trio.jpg" alt="토프, 그린, 네이비 세 가지 색의 UNIQZE 맥세이프 카드지갑" width="1000" height="1000">
-          <h3>맥세이프 카드지갑</h3>
-          <p>붙이면 지갑, 펼치면 스탠드</p>
-          <a class="btn dark" href="https://naver.me/GwfiXqEL" target="_blank" rel="noopener">구매하기</a>
+          <h3 data-en="MagSafe Card Wallet">맥세이프 카드지갑</h3>
+          <p data-en="Snaps on as a wallet, opens into a stand">붙이면 지갑, 펼치면 스탠드</p>
+          <a class="btn dark" href="https://naver.me/GwfiXqEL" target="_blank" rel="noopener" data-en="Buy Now">구매하기</a>
         </article>
         <article class="prod">
           <img src="assets/case-natural.jpg" alt="맥세이프 링이 있는 투명 휴대폰 케이스" width="900" height="900">
-          <h3>맥세이프 케이스</h3>
-          <p>아이폰 · 갤럭시용 투명 케이스</p>
-          <a class="btn dark" href="https://naver.me/F1aHkB1M" target="_blank" rel="noopener">구매하기</a>
+          <h3 data-en="MagSafe Case">맥세이프 케이스</h3>
+          <p data-en="Clear case for iPhone and Galaxy">아이폰 · 갤럭시용 투명 케이스</p>
+          <a class="btn dark" href="https://naver.me/F1aHkB1M" target="_blank" rel="noopener" data-en="Buy Now">구매하기</a>
         </article>
       </div>
     </div>
@@ -449,16 +456,16 @@ body{font-weight:400}
     <div class="wrap">
       <div class="sec-head">
         <span class="caps">L'Atelier</span>
-        <h2>하우스를 이끄는 <em>두 사람</em></h2>
+        <h2 data-en="The two who <em>lead the house</em>">하우스를 이끄는 <em>두 사람</em></h2>
       </div>
       <div class="officers">
         <article class="member">
-          <h3>JIN<small>CEO · 최고경영자</small></h3>
-          <p>브랜드의 방향과 최종 결정을 맡습니다.</p>
+          <h3>JIN<small data-en="Chief Executive Officer">CEO · 최고경영자</small></h3>
+          <p data-en="Sets the brand direction and makes the final call.">브랜드의 방향과 최종 결정을 맡습니다.</p>
         </article>
         <article class="member">
-          <h3>SUN<small>CFO · 최고재무책임자</small></h3>
-          <p>재무와 사업의 균형을 맡습니다.</p>
+          <h3>SUN<small data-en="Chief Financial Officer">CFO · 최고재무책임자</small></h3>
+          <p data-en="Keeps finance and the business in balance.">재무와 사업의 균형을 맡습니다.</p>
         </article>
       </div>
     </div>
@@ -467,7 +474,7 @@ body{font-weight:400}
   <section class="closing">
     <div class="wrap">
       <span class="caps">Uniqze</span>
-      <h2>흔한 것은 많습니다.<br>우리는 하나뿐인 것을 만듭니다.</h2>
+      <h2 data-en="Common things are everywhere.<br>We make the one of a kind.">흔한 것은 많습니다.<br>우리는 하나뿐인 것을 만듭니다.</h2>
       <p class="address" id="site-address">UNIQZE-HOLDINGS</p>
     </div>
   </section>
@@ -477,11 +484,11 @@ body{font-weight:400}
   <div class="foot">
     <div>
       <h4>UNIQZE HOLDINGS</h4>
-      <p>유니크제 홀딩스</p>
+      <p data-en="Uniqze Holdings">유니크제 홀딩스</p>
     </div>
     <div>
       <span class="caps">House</span>
-      <p>마케팅 회사<br>경기도 파주시</p>
+      <p data-en="Marketing Company<br>Paju, Gyeonggi-do, Korea">마케팅 회사<br>경기도 파주시</p>
     </div>
     <div>
       <span class="caps">Métiers</span>
@@ -503,6 +510,21 @@ body{font-weight:400}
   if(location.protocol.indexOf('http')===0 && /uniqze/i.test(location.href)){
     el.textContent=(location.host+location.pathname).replace(/\/$/,'').replace(/\/index\.html$/,'');
   }
+})();
+
+// 언어 전환: 한국어 원문은 처음 바꿀 때 기억해 두고, data-en 값과 맞바꾼다
+(function(){
+  var els=document.querySelectorAll('[data-en]'),btns=document.querySelectorAll('.lang button');
+  function set(l){
+    els.forEach(function(e){if(e.dataset.ko===undefined)e.dataset.ko=e.innerHTML;e.innerHTML=l==='en'?e.dataset.en:e.dataset.ko;});
+    document.documentElement.lang=l;
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l);});
+    try{localStorage.setItem('uniqze-lang',l);}catch(e){}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang);});});
+  var q=/[?&]lang=(en|ko)/.exec(location.search),saved=null;
+  try{saved=localStorage.getItem('uniqze-lang');}catch(e){}
+  var l=q?q[1]:saved; if(l==='en')set('en');
 })();
 </script>
 </body>
