@@ -341,6 +341,9 @@ button.address{background:none;color:inherit;cursor:pointer;display:inline-flex;
 button.address small{font-family:var(--sans,inherit);font-size:.68rem;letter-spacing:.08em;opacity:.6}
 button.address:hover,button.address.done{background:var(--ink);color:var(--ivory)}
 button.address.done small{opacity:1}
+.contact{margin-top:clamp(24px,4vw,36px);display:grid;justify-items:center;gap:8px}
+.contact small{font-family:var(--display);letter-spacing:.16em;font-size:.8rem;opacity:.65}
+.closing .address{margin-top:clamp(18px,3vw,26px)}
 </style>
 </head>
 <body>
@@ -477,10 +480,11 @@ button.address.done small{opacity:1}
     </div>
   </section>
 
-  <section class="closing">
+  <section class="closing" id="contact">
     <div class="wrap">
       <span class="caps">Uniqze</span>
       <h2 data-en="Common things are everywhere.<br>We make the one of a kind.">흔한 것은 많습니다.<br>우리는 하나뿐인 것을 만듭니다.</h2>
+      <div class="contact"><a class="btn dark" href="https://pf.kakao.com/_xlVMDX/chat" target="_blank" rel="noopener" data-en="Contact us on KakaoTalk">카카오톡 문의</a><small>@uniqze</small></div>
       <button type="button" class="address" id="site-address" aria-label="홈페이지 주소 복사"><span id="site-url">uniqze.co.kr</span><small id="copy-hint" data-en="Tap to copy link">눌러서 주소 복사</small></button>
     </div>
   </section>
@@ -490,7 +494,7 @@ button.address.done small{opacity:1}
   <div class="foot">
     <div>
       <h4>UNIQZE HOLDINGS</h4>
-      <p data-en="Uniqze Holdings<br>Business Reg. No. 360-11-03337">유니크제 홀딩스<br>사업자등록번호 360-11-03337</p>
+      <p data-en="Uniqze Holdings<br>Business Reg. No. 360-11-03337<br><a href=&quot;https://pf.kakao.com/_xlVMDX/chat&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; style=&quot;text-decoration:underline;text-underline-offset:3px&quot;>KakaoTalk Channel @uniqze</a>">유니크제 홀딩스<br>사업자등록번호 360-11-03337<br><a href="https://pf.kakao.com/_xlVMDX/chat" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">카카오톡 채널 @uniqze</a></p>
     </div>
     <div>
       <span class="caps">House</span>
