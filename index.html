@@ -337,6 +337,10 @@ html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] .b h3,html[lang="en"] .pro
 .quote .src{display:block;margin-top:12px;font-family:var(--display);font-size:.78rem;letter-spacing:.14em;opacity:.65}
 .quote .src::before{content:"— "}
 .hero h1{font-size:clamp(1rem,4.1vw,2.4rem);line-height:1.55;word-break:keep-all}
+button.address{background:none;color:inherit;cursor:pointer;display:inline-flex;flex-direction:column;align-items:center;gap:6px;-webkit-tap-highlight-color:transparent;transition:background .25s,color .25s}
+button.address small{font-family:var(--sans,inherit);font-size:.68rem;letter-spacing:.08em;opacity:.6}
+button.address:hover,button.address.done{background:var(--ink);color:var(--ivory)}
+button.address.done small{opacity:1}
 </style>
 </head>
 <body>
@@ -477,7 +481,7 @@ html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] .b h3,html[lang="en"] .pro
     <div class="wrap">
       <span class="caps">Uniqze</span>
       <h2 data-en="Common things are everywhere.<br>We make the one of a kind.">흔한 것은 많습니다.<br>우리는 하나뿐인 것을 만듭니다.</h2>
-      <p class="address" id="site-address">UNIQZE-HOLDINGS</p>
+      <button type="button" class="address" id="site-address" aria-label="홈페이지 주소 복사"><span id="site-url">uniqze.co.kr</span><small id="copy-hint" data-en="Tap to copy link">눌러서 주소 복사</small></button>
     </div>
   </section>
 </main>
@@ -508,10 +512,22 @@ html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] .b h3,html[lang="en"] .pro
 <script>
 // 접속한 주소를 그대로 보여 준다(파일로 열었을 때는 기본 표기 유지)
 (function(){
-  var el=document.getElementById('site-address');
-  if(location.protocol.indexOf('http')===0 && /uniqze/i.test(location.href)){
-    el.textContent=(location.host+location.pathname).replace(/\/$/,'').replace(/\/index\.html$/,'');
+  var btn=document.getElementById('site-address'),hint=document.getElementById('copy-hint'),t;
+  var url=location.protocol.indexOf('http')===0?location.origin+'/':'https://uniqze.co.kr/';
+  function done(ok){
+    var en=document.documentElement.lang==='en';
+    hint.textContent=ok?(en?'Link copied':'주소가 복사되었습니다'):(en?'Copy failed':'복사하지 못했습니다');
+    btn.classList.toggle('done',ok);
+    clearTimeout(t);t=setTimeout(function(){btn.classList.remove('done');hint.textContent=document.documentElement.lang==='en'?'Tap to copy link':'눌러서 주소 복사';},2000);
   }
+  function fallback(){
+    var a=document.createElement('textarea');a.value=url;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();
+    var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    document.body.removeChild(a);done(ok);
+  }
+  btn.addEventListener('click',function(){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){done(true);},fallback);}else fallback();
+  });
 })();
 
 // 언어 전환: 한국어 원문은 처음 바꿀 때 기억해 두고, data-en 값과 맞바꾼다
